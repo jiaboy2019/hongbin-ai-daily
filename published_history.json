@@ -1,5 +1,5 @@
 {
-  "last_issue": 15,
+  "last_issue": 16,
   "items": [
     {
       "key": "2d093e89461704ab14bd",
@@ -1440,6 +1440,41 @@
       "key": "ba0c653a698931719070",
       "title": "Anthropic CEO Dario Amodei Says Some AI Deployments May Need to Slow So Workers Can Adapt",
       "date": "2026-11-28"
+    },
+    {
+      "key": "5c857c161b48d83c621c",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "date": "2026-11-29"
+    },
+    {
+      "key": "cda5221dbb05182479e5",
+      "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
+      "date": "2026-11-29"
+    },
+    {
+      "key": "c7491184cda9ce6c202a",
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "date": "2026-11-29"
+    },
+    {
+      "key": "0b0274817629d48d995a",
+      "title": "谷歌确认启动Gemini 4训练：别被万亿参数带偏，数据和评测才是关键",
+      "date": "2026-11-29"
+    },
+    {
+      "key": "3c478cf6d45a60690afd",
+      "title": "疑打脸黄仁勋？英伟达顶级芯片被曝现身上海",
+      "date": "2026-11-29"
+    },
+    {
+      "key": "f5f4cb1c32f925d73ccf",
+      "title": "纳德拉承认微软放缓应届生招聘，AI 时代年轻人的第一份工作更难拿",
+      "date": "2026-11-29"
+    },
+    {
+      "key": "8955627f145611e0dc6d",
+      "title": "宇树王兴兴的2000万台机器人：制造账好算，需求账难还",
+      "date": "2026-11-29"
     }
   ]
 }

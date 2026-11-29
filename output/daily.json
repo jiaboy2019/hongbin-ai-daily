@@ -1,52 +1,52 @@
 {
-  "issue": "015",
-  "date": "2026-11-28",
+  "issue": "016",
+  "date": "2026-11-29",
   "headline": {
-    "title": "OpenAI 称苹果向供应商施压，要求他们放弃其设备",
-    "body": "OpenAI 称苹果向供应商施压，要求他们放弃其设备。",
-    "source": "Bloomberg.com"
+    "title": "人类否认克劳德“受过破坏工作的训练”",
+    "body": "人类否认克劳德“受过破坏工作的训练”。",
+    "source": "TechCrunch"
   },
   "updates": [
     {
       "tag": "AI动态",
-      "title": "洛杉矶学区屏蔽谷歌的人工智能搜索功能",
-      "body": "该公司坚称人工智能概述和搜索是一揽子交易。",
-      "source": "Engadget"
+      "title": "8192张昇腾训出285B大模型",
+      "body": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开。",
+      "source": "量子位"
     },
     {
       "tag": "产品应用",
-      "title": "一张图片就能生成3D模型",
-      "body": "一张图片就能生成3D模型。",
-      "source": "新浪财经"
+      "title": "OpenAI 的新反诉指控苹果",
+      "body": "OpenAI 的新反诉指控苹果“非法向供应商施压”。",
+      "source": "TechCrunch"
     },
     {
       "tag": "前沿科技",
-      "title": "付费让Claude训练AI",
-      "body": "付费让Claude训练AI。",
-      "source": "华尔街见闻"
+      "title": "谷歌确认启动Gemini 4训练",
+      "body": "谷歌确认启动Gemini 4训练：别被万亿参数带偏，数据和评测才是关键。",
+      "source": "CSDN"
     }
   ],
   "leaders": [
     {
-      "name": "杨立昆｜AI科学家",
-      "title": "从卷积神经网络到世界模型",
-      "body": "从卷积神经网络到世界模型：杨立昆数十年坚守基础研究并离开Meta创立AMI Labs。",
-      "source": "虎嗅网",
-      "published_at": "2026-11-27T19:57:05+08:00"
+      "name": "黄仁勋｜英伟达CEO",
+      "title": "疑打脸黄仁勋？英伟达顶级芯片被曝现身上海",
+      "body": "疑打脸黄仁勋？英伟达顶级芯片被曝现身上海。",
+      "source": "阿波罗新闻网",
+      "published_at": "2026-11-28T11:37:10+08:00"
     },
     {
-      "name": "Jensen Huang｜英伟达CEO",
-      "title": "Nvidia 恢复黄仁勋的职位",
-      "body": "Nvidia 恢复黄仁勋的职位，微软在 AI Overviews 中投放广告：最新行业动态。",
-      "source": "Performance Marketing World",
-      "published_at": "2026-11-27T18:04:28+08:00"
+      "name": "纳德拉｜微软CEO",
+      "title": "纳德拉承认微软放缓应届生招聘",
+      "body": "纳德拉承认微软放缓应届生招聘，AI 时代年轻人的第一份工作更难拿。",
+      "source": "IT之家",
+      "published_at": "2026-11-27T11:54:00+08:00"
     },
     {
-      "name": "Dario Amodei｜Anthropic CEO",
-      "title": "一些人工智能部署可能需要放慢速度",
-      "body": "Anthropic 首席执行官 Dario Amodei 表示，一些人工智能部署可能需要放慢速度，以便工作人员能够适应。",
-      "source": "Metaintro",
-      "published_at": "2026-11-26T19:32:09+08:00"
+      "name": "王兴兴｜宇树科技创始人",
+      "title": "宇树王兴兴的2000万台机器人",
+      "body": "宇树王兴兴的2000万台机器人：制造账好算，需求账难还。",
+      "source": "OFweek机器人网",
+      "published_at": "2026-11-27T15:25:00+08:00"
     }
   ]
 }
