@@ -1,52 +1,52 @@
 {
-  "issue": "017",
-  "date": "2026-11-30",
+  "issue": "018",
+  "date": "2026-12-01",
   "headline": {
-    "title": "能索降落地、贴地疾行、低位取物，优必选发布全新一代人形机器人",
-    "body": "能索降落地、贴地疾行、低位取物，优必选发布全新一代人形机器人。",
-    "source": "东方财富"
+    "title": "新一代模型预训练至少推迟六周",
+    "body": "Anthropic首席执行官呼吁为AI踩刹车：新一代模型预训练至少推迟六周。",
+    "source": "人工智能"
   },
   "updates": [
     {
       "tag": "AI动态",
-      "title": "腾讯发布AI语音助手Chatterfly",
-      "body": "腾讯发布AI语音助手Chatterfly。",
-      "source": "凤凰网"
+      "title": "黄仁勋或缺席GTC 大会",
+      "body": "黄仁勋或缺席GTC 大会。",
+      "source": "极客公园"
     },
     {
       "tag": "产品应用",
-      "title": "The Information 发布调查报道",
-      "body": "The Information 发布调查报道。",
-      "source": "智源社区"
+      "title": "英伟达联手四伙伴在以色列部署超20万颗GPU",
+      "body": "英伟达联手四伙伴在以色列部署超20万颗GPU，AI算力基建扩张至2030年。",
+      "source": "新浪财经_金融信息服务商"
     },
     {
       "tag": "前沿科技",
-      "title": "AgentScope实战",
-      "body": "AgentScope实战：阿里开源多智能体框架的消息、Pipeline与选型解析。",
-      "source": "CSDN"
+      "title": "让物理AI走进车间",
+      "body": "让物理AI走进车间，亿脑万象工业大模型在联合国全球首发。",
+      "source": "量子位 QbitAI"
     }
   ],
   "leaders": [
     {
+      "name": "阿莫迪｜Anthropic CEO",
+      "title": "宣称已推迟下一代模型预训练、提升安全性",
+      "body": "Anthropic CEO 阿莫迪呼吁加强前沿 AI 监管，宣称已推迟下一代模型预训练、提升安全性。",
+      "source": "IT之家",
+      "published_at": "2026-11-30T22:46:29+08:00"
+    },
+    {
+      "name": "Sam Altman｜OpenAI CEO",
+      "title": "值此ChatGPT问世四周年之际",
+      "body": "OpenAI的萨姆·阿尔特曼呼吁对ChatGPT实施限制，值此ChatGPT问世四周年之际。",
+      "source": "NewsBytes",
+      "published_at": "2026-12-01T13:44:04+08:00"
+    },
+    {
       "name": "黄仁勋｜英伟达CEO",
-      "title": "英伟达即将推出全新芯片",
-      "body": "特朗普帮黄仁勋“做宣传”：英伟达即将推出全新芯片，性能超越Blackwell。",
-      "source": "东方财富",
-      "published_at": "2026-11-30T09:28:49+08:00"
-    },
-    {
-      "name": "王兴兴｜宇树科技创始人",
-      "title": "后空翻能上达人秀",
-      "body": "后空翻能上达人秀，拧螺丝进不了车间，中间差的是泛化能力|宇树机器人|王兴兴|泛化能力_新浪新闻。",
-      "source": "新浪网",
-      "published_at": "2026-11-29T12:50:00+08:00"
-    },
-    {
-      "name": "马斯克｜xAI创始人",
-      "title": "Anthropic联创发文",
-      "body": "Anthropic联创发文：2033年人类沦为AI翻译官，马斯克：奇点已经来了。",
-      "source": "36Kr",
-      "published_at": "2026-11-29T16:39:00+08:00"
+      "title": "英伟达将严格落实AI出口管制",
+      "body": "黄仁勋表态：英伟达将严格落实AI出口管制，新设岗位统筹全公司合规与安全监管。",
+      "source": "人工智能",
+      "published_at": "2026-12-01T08:07:00+08:00"
     }
   ]
 }

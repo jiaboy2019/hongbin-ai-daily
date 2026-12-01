@@ -1,5 +1,5 @@
 {
-  "last_issue": 17,
+  "last_issue": 18,
   "items": [
     {
       "key": "2d093e89461704ab14bd",
@@ -1510,6 +1510,41 @@
       "key": "afb95a6ed899764f0f3d",
       "title": "Anthropic联创发文：2033年人类沦为AI翻译官，马斯克：奇点已经来了",
       "date": "2026-11-30"
+    },
+    {
+      "key": "8f18c17386e148611abd",
+      "title": "Anthropic首席执行官呼吁为AI踩刹车：新一代模型预训练至少推迟六周",
+      "date": "2026-12-01"
+    },
+    {
+      "key": "2fa852b7b6bf0d1ddb9b",
+      "title": "与听证会撞期，黄仁勋或缺席GTC 大会；苹果推出5 款（RED）新品；Anthropic 推迟新模型预训练六周｜极客早知道",
+      "date": "2026-12-01"
+    },
+    {
+      "key": "41c2dbeaaee63557e834",
+      "title": "英伟达联手四伙伴在以色列部署超20万颗GPU，AI算力基建扩张至2030年",
+      "date": "2026-12-01"
+    },
+    {
+      "key": "caf561fff4a534511740",
+      "title": "让物理AI走进车间，亿脑万象工业大模型在联合国全球首发",
+      "date": "2026-12-01"
+    },
+    {
+      "key": "85d666a9e65d030ab320",
+      "title": "Anthropic CEO 阿莫迪呼吁加强前沿 AI 监管，宣称已推迟下一代模型预训练、提升安全性",
+      "date": "2026-12-01"
+    },
+    {
+      "key": "e18ab02c1de5f26f3fbc",
+      "title": "OpenAI's Sam Altman calls for limits as ChatGPT turns 4",
+      "date": "2026-12-01"
+    },
+    {
+      "key": "268bea7834aef442be29",
+      "title": "黄仁勋表态：英伟达将严格落实AI出口管制，新设岗位统筹全公司合规与安全监管",
+      "date": "2026-12-01"
     }
   ]
 }
