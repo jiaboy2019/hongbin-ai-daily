@@ -1,52 +1,52 @@
 {
-  "issue": "018",
-  "date": "2026-12-01",
+  "issue": "020",
+  "date": "2026-12-03",
   "headline": {
-    "title": "新一代模型预训练至少推迟六周",
-    "body": "Anthropic首席执行官呼吁为AI踩刹车：新一代模型预训练至少推迟六周。",
-    "source": "人工智能"
+    "title": "NVIDIA 本地 AI 最新动态",
+    "body": "NVIDIA 本地 AI 最新动态：DGX Spark 集群扩展至8 台，NVIDIA RTX Spark 系统现已支持实验性Linux 发行版。",
+    "source": "NVIDIA"
   },
   "updates": [
     {
       "tag": "AI动态",
-      "title": "黄仁勋或缺席GTC 大会",
-      "body": "黄仁勋或缺席GTC 大会。",
-      "source": "极客公园"
+      "title": "黄仁勋承认NVIDIA AI芯片已运往中国",
+      "body": "黄仁勋承认NVIDIA AI芯片已运往中国。",
+      "source": "Engadget"
     },
     {
       "tag": "产品应用",
-      "title": "英伟达联手四伙伴在以色列部署超20万颗GPU",
-      "body": "英伟达联手四伙伴在以色列部署超20万颗GPU，AI算力基建扩张至2030年。",
-      "source": "新浪财经_金融信息服务商"
+      "title": "百度开源文心无限SVG",
+      "body": "百度开源文心无限SVG，小模型物理AI布局意义何在。",
+      "source": "手机新浪网"
     },
     {
       "tag": "前沿科技",
-      "title": "让物理AI走进车间",
-      "body": "让物理AI走进车间，亿脑万象工业大模型在联合国全球首发。",
-      "source": "量子位 QbitAI"
+      "title": "一知智能新一代交互智能体发布会在杭州举行",
+      "body": "一知智能新一代交互智能体发布会在杭州举行。",
+      "source": "新华网浙江"
     }
   ],
   "leaders": [
     {
-      "name": "阿莫迪｜Anthropic CEO",
-      "title": "宣称已推迟下一代模型预训练、提升安全性",
-      "body": "Anthropic CEO 阿莫迪呼吁加强前沿 AI 监管，宣称已推迟下一代模型预训练、提升安全性。",
-      "source": "IT之家",
-      "published_at": "2026-11-30T22:46:29+08:00"
-    },
-    {
-      "name": "Sam Altman｜OpenAI CEO",
-      "title": "值此ChatGPT问世四周年之际",
-      "body": "OpenAI的萨姆·阿尔特曼呼吁对ChatGPT实施限制，值此ChatGPT问世四周年之际。",
-      "source": "NewsBytes",
-      "published_at": "2026-12-01T13:44:04+08:00"
-    },
-    {
       "name": "黄仁勋｜英伟达CEO",
-      "title": "英伟达将严格落实AI出口管制",
-      "body": "黄仁勋表态：英伟达将严格落实AI出口管制，新设岗位统筹全公司合规与安全监管。",
-      "source": "人工智能",
-      "published_at": "2026-12-01T08:07:00+08:00"
+      "title": "英伟达照样放开源大招",
+      "body": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent。",
+      "source": "量子位",
+      "published_at": "2026-12-02T08:05:16+08:00"
+    },
+    {
+      "name": "王兴兴｜宇树科技创始人",
+      "title": "宇树科技王兴兴：自训练将推动机器人能力快速提升",
+      "body": "宇树科技王兴兴：自训练将推动机器人能力快速提升。",
+      "source": "新浪网",
+      "published_at": "2026-12-02T08:56:37+08:00"
+    },
+    {
+      "name": "扎克伯格｜Meta CEO",
+      "title": "AI硬件能否迎来新风口",
+      "body": "AI硬件能否迎来新风口？Meta推出299美元随身设备Muse Charm 扎克伯格押注下一代流量入口。",
+      "source": "财联社",
+      "published_at": "2026-12-02T06:36:58+08:00"
     }
   ]
 }
