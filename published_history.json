@@ -1,5 +1,5 @@
 {
-  "last_issue": 22,
+  "last_issue": 23,
   "items": [
     {
       "key": "2d093e89461704ab14bd",
@@ -1650,6 +1650,41 @@
       "key": "36ebd43496849937f7e1",
       "title": "Mark Zuckerberg may launch a Meta smartphone, CTO teases constellation of Muse AI devices",
       "date": "2026-12-05"
+    },
+    {
+      "key": "bc9e55c8018401ad25dc",
+      "title": "Google 在 Search 中推出 Gemini 4 Neon 模型，面向 AI Pro 与 Ultra 订阅用户",
+      "date": "2026-12-06"
+    },
+    {
+      "key": "eae2e58d3a3701ba6ad6",
+      "title": "Anthropic 公开预训练Loss曲线：警告OpenAI算力红线失效，GEO优化需关注强化学习风险",
+      "date": "2026-12-06"
+    },
+    {
+      "key": "327656aa4947f6a2c9ea",
+      "title": "Anthropic 称今年多数 Claude 模型训练算力低于 10²⁶ FLOPs，近期 AI 能力提升相比算力更依赖于算法改进",
+      "date": "2026-12-06"
+    },
+    {
+      "key": "d8399f32279b76badaa8",
+      "title": "DeepSeek、Qwen、Kimi刷屏！中国开源大模型霸榜全球最大AI开源社区",
+      "date": "2026-12-06"
+    },
+    {
+      "key": "f14dd21c8a2a7df42a85",
+      "title": "不到四年身价近万亿？梁文锋的财富是AI 浪潮下的技术注脚|DeepSeek|梁文锋|AI_新浪新闻",
+      "date": "2026-12-06"
+    },
+    {
+      "key": "d9a8d2e6a66c6cf79640",
+      "title": "黄仁勋承认英伟达芯片遭到走私，“遗憾地”",
+      "date": "2026-12-06"
+    },
+    {
+      "key": "6dcb9bd77a3514fc7553",
+      "title": "微软纳德拉亲测AI开发，成功打造“梦想Win11待办应用”",
+      "date": "2026-12-06"
     }
   ]
 }

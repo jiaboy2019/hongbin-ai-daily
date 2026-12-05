@@ -1,52 +1,52 @@
 {
-  "issue": "022",
-  "date": "2026-12-05",
+  "issue": "023",
+  "date": "2026-12-06",
   "headline": {
-    "title": "特朗普仍大力宣传台积电工厂，尽管英伟达丑闻给人工智能赌注蒙上阴影",
-    "body": "特朗普仍大力宣传台积电工厂，尽管英伟达丑闻给人工智能赌注蒙上阴影。",
-    "source": "Bloomberg.com"
+    "title": "面向 AI Pro 与 Ultra 订阅用户",
+    "body": "Google 在 Search 中推出 Gemini 4 Neon 模型，面向 AI Pro 与 Ultra 订阅用户。",
+    "source": "CryptoRank"
   },
   "updates": [
     {
       "tag": "AI动态",
-      "title": "有人在人性聆听吗",
-      "body": "有人在人性聆听吗。",
-      "source": "IEEE Spectrum"
+      "title": "Anthropic 公开预训练Loss曲线",
+      "body": "Anthropic 公开预训练Loss曲线：警告OpenAI算力红线失效。",
+      "source": "https://zgeo.net/"
     },
     {
       "tag": "产品应用",
-      "title": "OpenAI 正在限制其独立评估人员",
-      "body": "OpenAI 在其实验室中托管独立评估员的试点已经遭到投诉。",
-      "source": "TechCrunch"
+      "title": "近期 AI 能力提升相比算力更依赖于算法改进",
+      "body": "Anthropic 称今年多数 Claude 模型训练算力低于 10²⁶ FLOPs。",
+      "source": "光通信Pro"
     },
     {
       "tag": "前沿科技",
-      "title": "Ars Live：如何确保人工智能造福社会",
-      "body": "请加入我们与 Alondra Nelson 的对话，他帮助制定了人工智能权利法案。",
-      "source": "Ars Technica"
+      "title": "中国开源大模型霸榜全球最大AI开源社区",
+      "body": "DeepSeek、Qwen、Kimi刷屏！中国开源大模型霸榜全球最大AI开源社区。",
+      "source": "凤凰网科技"
     }
   ],
   "leaders": [
     {
+      "name": "梁文锋｜DeepSeek创始人",
+      "title": "不到四年身价近万亿",
+      "body": "不到四年身价近万亿？梁文锋的财富是AI 浪潮下的技术注脚|DeepSeek|梁文锋|AI_新浪新闻。",
+      "source": "新浪网",
+      "published_at": "2026-12-04T10:43:00+08:00"
+    },
+    {
       "name": "黄仁勋｜英伟达CEO",
-      "title": "黄仁勋首次公开承认英伟达芯片被走私至中国",
-      "body": "黄仁勋首次公开承认英伟达芯片被走私至中国，称黄乐被拘时曾托人向美商务部打听: 中国·国际。",
-      "source": "韩民族日报",
-      "published_at": "2026-12-04T13:02:00+08:00"
+      "title": "黄仁勋承认英伟达芯片遭到走私，“遗憾地”",
+      "body": "黄仁勋承认英伟达芯片遭到走私，“遗憾地”。",
+      "source": "FourWeekMBA",
+      "published_at": "2026-12-04T12:56:32+08:00"
     },
     {
-      "name": "马斯克｜xAI创始人",
-      "title": "FSD入华、与SpaceX合并进展、机器人量产",
-      "body": "FSD入华、与SpaceX合并进展、机器人量产，马斯克在股东大会回应一切。",
-      "source": "36氪",
-      "published_at": "2026-12-03T18:27:00+08:00"
-    },
-    {
-      "name": "Mark Zuckerberg｜Meta CEO",
-      "title": "马克·扎克伯格可能会推出 Meta 智能手机",
-      "body": "马克·扎克伯格可能会推出 Meta 智能手机，首席技术官透露 Muse AI 设备群。",
-      "source": "India Today",
-      "published_at": "2026-12-04T12:01:44+08:00"
+      "name": "纳德拉｜微软CEO",
+      "title": "微软纳德拉亲测AI开发",
+      "body": "微软纳德拉亲测AI开发，成功打造“梦想Win11待办应用”。",
+      "source": "凤凰网科技",
+      "published_at": "2026-12-05T10:55:02+08:00"
     }
   ]
 }
