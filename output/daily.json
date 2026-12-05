@@ -1,52 +1,52 @@
 {
-  "issue": "021",
-  "date": "2026-12-04",
+  "issue": "022",
+  "date": "2026-12-05",
   "headline": {
-    "title": "腾讯云姚一兆：推动AI从技术突破走向产业纵深",
-    "body": "腾讯云姚一兆：推动AI从技术突破走向产业纵深。",
-    "source": "新华网"
+    "title": "特朗普仍大力宣传台积电工厂，尽管英伟达丑闻给人工智能赌注蒙上阴影",
+    "body": "特朗普仍大力宣传台积电工厂，尽管英伟达丑闻给人工智能赌注蒙上阴影。",
+    "source": "Bloomberg.com"
   },
   "updates": [
     {
       "tag": "AI动态",
-      "title": "OpenAI已展开谈判",
-      "body": "OpenAI已展开谈判，拟收购AI智能体初创企业Cowboy Labs。",
-      "source": "36氪"
+      "title": "有人在人性聆听吗",
+      "body": "有人在人性聆听吗。",
+      "source": "IEEE Spectrum"
     },
     {
       "tag": "产品应用",
-      "title": "独家｜字节Seed分享大模型技术思考和路线",
-      "body": "独家｜字节Seed首次分享大模型技术思考和路线。",
-      "source": "36氪"
+      "title": "OpenAI 正在限制其独立评估人员",
+      "body": "OpenAI 在其实验室中托管独立评估员的试点已经遭到投诉。",
+      "source": "TechCrunch"
     },
     {
       "tag": "前沿科技",
-      "title": "再度呼吁支持发展开源AI模型",
-      "body": "英伟达CEO黄仁勋出席美众议院闭门听证会，再度呼吁支持发展开源AI模型。",
-      "source": "手机新浪网"
+      "title": "Ars Live：如何确保人工智能造福社会",
+      "body": "请加入我们与 Alondra Nelson 的对话，他帮助制定了人工智能权利法案。",
+      "source": "Ars Technica"
     }
   ],
   "leaders": [
     {
       "name": "黄仁勋｜英伟达CEO",
-      "title": "英伟达首席执行官黄仁勋呼吁支持开源人工智能模型",
-      "body": "英伟达首席执行官黄仁勋呼吁支持开源人工智能模型。",
-      "source": "TOKENPOST",
-      "published_at": "2026-12-02T15:44:47+08:00"
+      "title": "黄仁勋首次公开承认英伟达芯片被走私至中国",
+      "body": "黄仁勋首次公开承认英伟达芯片被走私至中国，称黄乐被拘时曾托人向美商务部打听: 中国·国际。",
+      "source": "韩民族日报",
+      "published_at": "2026-12-04T13:02:00+08:00"
     },
     {
-      "name": "姚顺雨｜腾讯混元首席AI科学家",
-      "title": "腾讯为何携手儒意",
-      "body": "姚顺雨掌舵混元之后，腾讯为何携手儒意，攻坚影视垂类大模型与世界模型。",
-      "source": "雷达财经",
-      "published_at": "2026-12-02T10:25:00+08:00"
+      "name": "马斯克｜xAI创始人",
+      "title": "FSD入华、与SpaceX合并进展、机器人量产",
+      "body": "FSD入华、与SpaceX合并进展、机器人量产，马斯克在股东大会回应一切。",
+      "source": "36氪",
+      "published_at": "2026-12-03T18:27:00+08:00"
     },
     {
-      "name": "王兴兴｜宇树科技创始人",
-      "title": "人已经打不过机器人了",
-      "body": "人已经打不过机器人了！宇树王兴兴：已经能自己识别对手、自动开打。",
-      "source": "驱动之家",
-      "published_at": "2026-12-02T09:54:00+08:00"
+      "name": "Mark Zuckerberg｜Meta CEO",
+      "title": "马克·扎克伯格可能会推出 Meta 智能手机",
+      "body": "马克·扎克伯格可能会推出 Meta 智能手机，首席技术官透露 Muse AI 设备群。",
+      "source": "India Today",
+      "published_at": "2026-12-04T12:01:44+08:00"
     }
   ]
 }

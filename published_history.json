@@ -1,5 +1,5 @@
 {
-  "last_issue": 21,
+  "last_issue": 22,
   "items": [
     {
       "key": "2d093e89461704ab14bd",
@@ -1615,6 +1615,41 @@
       "key": "a896ef12dbab1a1f8014",
       "title": "人已经打不过机器人了！宇树王兴兴：已经能自己识别对手、自动开打",
       "date": "2026-12-04"
+    },
+    {
+      "key": "f202115d9d5db638e0ba",
+      "title": "Trump to Tout TSMC Plant Even as Nvidia Scandal Clouds AI Bet",
+      "date": "2026-12-05"
+    },
+    {
+      "key": "3d1603a782a4acdb9176",
+      "title": "Is Anyone at Anthropic Listening?",
+      "date": "2026-12-05"
+    },
+    {
+      "key": "b4bf6202fa22ca7b9412",
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "date": "2026-12-05"
+    },
+    {
+      "key": "a6b748609595a31dce2f",
+      "title": "Ars Live: How to make sure AI benefits society",
+      "date": "2026-12-05"
+    },
+    {
+      "key": "e46aa0e40698c343fcd0",
+      "title": "黄仁勋首次公开承认英伟达芯片被走私至中国，称黄乐被拘时曾托人向美商务部打听: 中国·国际",
+      "date": "2026-12-05"
+    },
+    {
+      "key": "05d0c47d0cd0621346ad",
+      "title": "FSD入华、与SpaceX合并进展、机器人量产，马斯克在股东大会回应一切",
+      "date": "2026-12-05"
+    },
+    {
+      "key": "36ebd43496849937f7e1",
+      "title": "Mark Zuckerberg may launch a Meta smartphone, CTO teases constellation of Muse AI devices",
+      "date": "2026-12-05"
     }
   ]
 }
