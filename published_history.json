@@ -1,5 +1,5 @@
 {
-  "last_issue": 23,
+  "last_issue": 24,
   "items": [
     {
       "key": "2d093e89461704ab14bd",
@@ -1685,6 +1685,41 @@
       "key": "6dcb9bd77a3514fc7553",
       "title": "微软纳德拉亲测AI开发，成功打造“梦想Win11待办应用”",
       "date": "2026-12-06"
+    },
+    {
+      "key": "5608588bf2e24faf593b",
+      "title": "Apple Needs to Reinvent iOS for AI, Not Replace the iPhone",
+      "date": "2026-12-07"
+    },
+    {
+      "key": "4f11a547fe97063417f8",
+      "title": "How Google Maps uses AI to forecast traffic",
+      "date": "2026-12-07"
+    },
+    {
+      "key": "021ad241ccc6d41be0b8",
+      "title": "Anthropic 投资者警告人工智能可能导致人类灭绝， 要求停止训练新模型",
+      "date": "2026-12-07"
+    },
+    {
+      "key": "cffc742a112a1596d396",
+      "title": "希诺智能与腾讯云合作发布病理AI推理大模型",
+      "date": "2026-12-07"
+    },
+    {
+      "key": "e8b68a02438ca82608c6",
+      "title": "宇树创始人王兴兴某种意义上，目前人已经打不过机器人了",
+      "date": "2026-12-07"
+    },
+    {
+      "key": "7515ea8c6c5dd083f5e4",
+      "title": "黄仁勋应对国会质询，英伟达高管同步向华盛顿“喊话”：AI已成美国经济支柱-市场参考",
+      "date": "2026-12-07"
+    },
+    {
+      "key": "814dc886d9327f8335c7",
+      "title": "今年供应超 1 亿颗尖端芯片，库克称苹果是台积电美国工厂首个也是最大客户",
+      "date": "2026-12-07"
     }
   ]
 }

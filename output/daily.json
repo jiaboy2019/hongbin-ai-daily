@@ -1,52 +1,52 @@
 {
-  "issue": "023",
-  "date": "2026-12-06",
+  "issue": "024",
+  "date": "2026-12-07",
   "headline": {
-    "title": "面向 AI Pro 与 Ultra 订阅用户",
-    "body": "Google 在 Search 中推出 Gemini 4 Neon 模型，面向 AI Pro 与 Ultra 订阅用户。",
-    "source": "CryptoRank"
+    "title": "苹果需要为 AI 重塑 iOS，而不是取代 iPhone",
+    "body": "苹果需要为 AI 重塑 iOS，而不是取代 iPhone。",
+    "source": "Bloomberg"
   },
   "updates": [
     {
       "tag": "AI动态",
-      "title": "Anthropic 公开预训练Loss曲线",
-      "body": "Anthropic 公开预训练Loss曲线：警告OpenAI算力红线失效。",
-      "source": "https://zgeo.net/"
+      "title": "Google 地图如何使用人工智能来预测交通",
+      "body": "谷歌地图预测交通状况和建议替代路线的能力依赖于该公司的人工智能智能。",
+      "source": "Engadget"
     },
     {
       "tag": "产品应用",
-      "title": "近期 AI 能力提升相比算力更依赖于算法改进",
-      "body": "Anthropic 称今年多数 Claude 模型训练算力低于 10²⁶ FLOPs。",
-      "source": "光通信Pro"
+      "title": "要求停止训练新模型",
+      "body": "Anthropic 投资者警告人工智能可能导致人类灭绝， 要求停止训练新模型。",
+      "source": "VOI.ID"
     },
     {
       "tag": "前沿科技",
-      "title": "中国开源大模型霸榜全球最大AI开源社区",
-      "body": "DeepSeek、Qwen、Kimi刷屏！中国开源大模型霸榜全球最大AI开源社区。",
-      "source": "凤凰网科技"
+      "title": "希诺智能与腾讯云合作发布病理AI推理大模型",
+      "body": "希诺智能与腾讯云合作发布病理AI推理大模型。",
+      "source": "证券之星"
     }
   ],
   "leaders": [
     {
-      "name": "梁文锋｜DeepSeek创始人",
-      "title": "不到四年身价近万亿",
-      "body": "不到四年身价近万亿？梁文锋的财富是AI 浪潮下的技术注脚|DeepSeek|梁文锋|AI_新浪新闻。",
-      "source": "新浪网",
-      "published_at": "2026-12-04T10:43:00+08:00"
+      "name": "王兴兴｜宇树科技创始人",
+      "title": "宇树创始人王兴兴某种意义上",
+      "body": "宇树创始人王兴兴某种意义上，目前人已经打不过机器人了。",
+      "source": "腾讯新闻",
+      "published_at": "2026-12-06T13:09:54+08:00"
     },
     {
       "name": "黄仁勋｜英伟达CEO",
-      "title": "黄仁勋承认英伟达芯片遭到走私，“遗憾地”",
-      "body": "黄仁勋承认英伟达芯片遭到走私，“遗憾地”。",
-      "source": "FourWeekMBA",
-      "published_at": "2026-12-04T12:56:32+08:00"
+      "title": "黄仁勋应对国会质询",
+      "body": "黄仁勋应对国会质询，英伟达高管同步向华盛顿“喊话”：AI已成美国经济支柱-市场参考。",
+      "source": "金十数据",
+      "published_at": "2026-12-05T11:14:56+08:00"
     },
     {
-      "name": "纳德拉｜微软CEO",
-      "title": "微软纳德拉亲测AI开发",
-      "body": "微软纳德拉亲测AI开发，成功打造“梦想Win11待办应用”。",
-      "source": "凤凰网科技",
-      "published_at": "2026-12-05T10:55:02+08:00"
+      "name": "库克｜苹果CEO",
+      "title": "今年供应超 1 亿颗尖端芯片",
+      "body": "今年供应超 1 亿颗尖端芯片，库克称苹果是台积电美国工厂首个也是最大客户。",
+      "source": "IT之家",
+      "published_at": "2026-12-05T09:38:48+08:00"
     }
   ]
 }
