@@ -1,52 +1,52 @@
 {
-  "issue": "024",
-  "date": "2026-12-07",
+  "issue": "025",
+  "date": "2026-12-08",
   "headline": {
-    "title": "苹果需要为 AI 重塑 iOS，而不是取代 iPhone",
-    "body": "苹果需要为 AI 重塑 iOS，而不是取代 iPhone。",
-    "source": "Bloomberg"
+    "title": "阿里发布视频大模型HappyWan",
+    "body": "阿里发布视频大模型HappyWan：全球首次支持45秒视频一次性直出！最低价0.3元/秒。",
+    "source": "驱动之家"
   },
   "updates": [
     {
       "tag": "AI动态",
-      "title": "Google 地图如何使用人工智能来预测交通",
-      "body": "谷歌地图预测交通状况和建议替代路线的能力依赖于该公司的人工智能智能。",
-      "source": "Engadget"
+      "title": "OpenAI、Anthropic再联发声明",
+      "body": "OpenAI、Anthropic再联发声明：新模型发现重大密码学缺陷。",
+      "source": "ThePaper.cn"
     },
     {
       "tag": "产品应用",
-      "title": "要求停止训练新模型",
-      "body": "Anthropic 投资者警告人工智能可能导致人类灭绝， 要求停止训练新模型。",
-      "source": "VOI.ID"
+      "title": "Meta在欧盟推出Muse AI智能体",
+      "body": "Meta在欧盟推出Muse AI智能体。",
+      "source": "Mezha.net"
     },
     {
       "tag": "前沿科技",
-      "title": "希诺智能与腾讯云合作发布病理AI推理大模型",
-      "body": "希诺智能与腾讯云合作发布病理AI推理大模型。",
-      "source": "证券之星"
+      "title": "DeepSeek悄悄投了一家机器人新公司",
+      "body": "DeepSeek悄悄投了一家机器人新公司。",
+      "source": "智东西"
     }
   ],
   "leaders": [
     {
-      "name": "王兴兴｜宇树科技创始人",
-      "title": "宇树创始人王兴兴某种意义上",
-      "body": "宇树创始人王兴兴某种意义上，目前人已经打不过机器人了。",
-      "source": "腾讯新闻",
-      "published_at": "2026-12-06T13:09:54+08:00"
+      "name": "Sam Altman｜OpenAI CEO",
+      "title": "比人类更聪明的人工智能即将到来",
+      "body": "OpenAI首席执行官萨姆·阿尔特曼表示，比人类更聪明的人工智能即将到来。",
+      "source": "NDTV",
+      "published_at": "2026-12-07T15:56:04+08:00"
     },
     {
       "name": "黄仁勋｜英伟达CEO",
-      "title": "黄仁勋应对国会质询",
-      "body": "黄仁勋应对国会质询，英伟达高管同步向华盛顿“喊话”：AI已成美国经济支柱-市场参考。",
-      "source": "金十数据",
-      "published_at": "2026-12-05T11:14:56+08:00"
+      "title": "【头条】黄仁勋闭门问讯重点一次看",
+      "body": "【头条】黄仁勋闭门问讯重点一次看!承认英伟达芯片遭走私中国、曾让手机电脑离身、亲自谈妥特朗普25%抽成。",
+      "source": "光通信Pro",
+      "published_at": "2026-12-06T08:18:32+08:00"
     },
     {
-      "name": "库克｜苹果CEO",
-      "title": "今年供应超 1 亿颗尖端芯片",
-      "body": "今年供应超 1 亿颗尖端芯片，库克称苹果是台积电美国工厂首个也是最大客户。",
-      "source": "IT之家",
-      "published_at": "2026-12-05T09:38:48+08:00"
+      "name": "马斯克｜xAI创始人",
+      "title": "AI已进入递归自我改进阶段",
+      "body": "马斯克：AI已进入递归自我改进阶段，Grok是唯一用X数据训练的模型。",
+      "source": "TradingView",
+      "published_at": "2026-12-07T11:34:46+08:00"
     }
   ]
 }

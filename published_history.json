@@ -1,5 +1,5 @@
 {
-  "last_issue": 24,
+  "last_issue": 25,
   "items": [
     {
       "key": "2d093e89461704ab14bd",
@@ -1720,6 +1720,41 @@
       "key": "814dc886d9327f8335c7",
       "title": "今年供应超 1 亿颗尖端芯片，库克称苹果是台积电美国工厂首个也是最大客户",
       "date": "2026-12-07"
+    },
+    {
+      "key": "f36f94285d0b5d6f3cd1",
+      "title": "阿里发布视频大模型HappyWan：全球首次支持45秒视频一次性直出！最低价0.3元/秒",
+      "date": "2026-12-08"
+    },
+    {
+      "key": "e6d7d6e6471ef41752a9",
+      "title": "OpenAI、Anthropic再联发声明：新模型发现重大密码学缺陷",
+      "date": "2026-12-08"
+    },
+    {
+      "key": "c66a7c5f8fa38a09e5ef",
+      "title": "Meta在欧盟推出Muse AI智能体",
+      "date": "2026-12-08"
+    },
+    {
+      "key": "7d39ead1d54db29c9aa0",
+      "title": "DeepSeek悄悄投了一家机器人新公司",
+      "date": "2026-12-08"
+    },
+    {
+      "key": "e58b0888100cad6c6db7",
+      "title": "AI Smarter Than Humans Is Almost Here, Says OpenAI CEO Sam Altman",
+      "date": "2026-12-08"
+    },
+    {
+      "key": "3dc95c99d214161b6a1f",
+      "title": "【头条】黄仁勋闭门问讯重点一次看!承认英伟达芯片遭走私中国、曾让手机电脑离身、亲自谈妥特朗普25%抽成",
+      "date": "2026-12-08"
+    },
+    {
+      "key": "7e482d1089219f8a89ff",
+      "title": "马斯克：AI已进入递归自我改进阶段，Grok是唯一用X数据训练的模型",
+      "date": "2026-12-08"
     }
   ]
 }
