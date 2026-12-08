@@ -1,5 +1,5 @@
 {
-  "last_issue": 25,
+  "last_issue": 26,
   "items": [
     {
       "key": "2d093e89461704ab14bd",
@@ -1755,6 +1755,41 @@
       "key": "7e482d1089219f8a89ff",
       "title": "马斯克：AI已进入递归自我改进阶段，Grok是唯一用X数据训练的模型",
       "date": "2026-12-08"
+    },
+    {
+      "key": "cf7a19c11f5454810fcc",
+      "title": "Canva Unveils New AI Agent in Bid to Defend Business From OpenAI",
+      "date": "2026-12-09"
+    },
+    {
+      "key": "a5ecffa4a92b677f9ee9",
+      "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+      "date": "2026-12-09"
+    },
+    {
+      "key": "aaf9913a2c4351eb9fa5",
+      "title": "US lawmakers sleepwalking into AI ‘catastrophe’, Microsoft president says",
+      "date": "2026-12-09"
+    },
+    {
+      "key": "d91cc0cecebb33ada710",
+      "title": "Google Debuts Updated AI Model for Generating, Editing Images",
+      "date": "2026-12-09"
+    },
+    {
+      "key": "3280d40c83ca08226700",
+      "title": "网络炸锅，Anthropic CEO承认“幕后推动”AI法案，网友质疑“抹黑英伟达和黄仁勋，就因为害怕开源模型”",
+      "date": "2026-12-09"
+    },
+    {
+      "key": "ab3da95b38164a18a473",
+      "title": "梁文锋署名DeepSeek发新论文，剑指大规模Agent训练",
+      "date": "2026-12-09"
+    },
+    {
+      "key": "4c444a5a90d4c57eec6c",
+      "title": "Google AI Ultra Subscribers Double Since Gemini 4 Launch: Sundar Pichai",
+      "date": "2026-12-09"
     }
   ]
 }

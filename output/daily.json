@@ -1,52 +1,52 @@
 {
-  "issue": "025",
-  "date": "2026-12-08",
+  "issue": "026",
+  "date": "2026-12-09",
   "headline": {
-    "title": "阿里发布视频大模型HappyWan",
-    "body": "阿里发布视频大模型HappyWan：全球首次支持45秒视频一次性直出！最低价0.3元/秒。",
-    "source": "驱动之家"
+    "title": "Canva 推出新的 AI 代理，以防御 OpenAI 的业务",
+    "body": "Canva 推出新的 AI 代理，以防御 OpenAI 的业务。",
+    "source": "Bloomberg.com"
   },
   "updates": [
     {
       "tag": "AI动态",
-      "title": "OpenAI、Anthropic再联发声明",
-      "body": "OpenAI、Anthropic再联发声明：新模型发现重大密码学缺陷。",
-      "source": "ThePaper.cn"
+      "title": "亚马逊再次推出送货机器人",
+      "body": "亚马逊的新型送货机器人是更广泛地推进机器人、无人机领域的一部分。",
+      "source": "Ars Technica"
     },
     {
       "tag": "产品应用",
-      "title": "Meta在欧盟推出Muse AI智能体",
-      "body": "Meta在欧盟推出Muse AI智能体。",
-      "source": "Mezha.net"
+      "title": "微软总裁称美国议员梦游人工智能“灾难”",
+      "body": "微软总裁称美国议员梦游人工智能“灾难”。",
+      "source": "Financial Times"
     },
     {
       "tag": "前沿科技",
-      "title": "DeepSeek悄悄投了一家机器人新公司",
-      "body": "DeepSeek悄悄投了一家机器人新公司。",
-      "source": "智东西"
+      "title": "谷歌推出用于生成、编辑图像的更新人工智能模型",
+      "body": "谷歌首次推出用于生成、编辑图像的更新人工智能模型。",
+      "source": "Bloomberg.com"
     }
   ],
   "leaders": [
     {
-      "name": "Sam Altman｜OpenAI CEO",
-      "title": "比人类更聪明的人工智能即将到来",
-      "body": "OpenAI首席执行官萨姆·阿尔特曼表示，比人类更聪明的人工智能即将到来。",
-      "source": "NDTV",
-      "published_at": "2026-12-07T15:56:04+08:00"
-    },
-    {
       "name": "黄仁勋｜英伟达CEO",
-      "title": "【头条】黄仁勋闭门问讯重点一次看",
-      "body": "【头条】黄仁勋闭门问讯重点一次看!承认英伟达芯片遭走私中国、曾让手机电脑离身、亲自谈妥特朗普25%抽成。",
-      "source": "光通信Pro",
-      "published_at": "2026-12-06T08:18:32+08:00"
+      "title": "就因为害怕开源模型",
+      "body": "网络炸锅，Anthropic CEO承认“幕后推动”AI法案，网友质疑“抹黑英伟达和黄仁勋，就因为害怕开源模型”。",
+      "source": "36Kr",
+      "published_at": "2026-12-07T18:58:00+08:00"
     },
     {
-      "name": "马斯克｜xAI创始人",
-      "title": "AI已进入递归自我改进阶段",
-      "body": "马斯克：AI已进入递归自我改进阶段，Grok是唯一用X数据训练的模型。",
+      "name": "梁文锋｜DeepSeek创始人",
+      "title": "梁文锋署名DeepSeek发新论文",
+      "body": "梁文锋署名DeepSeek发新论文，剑指大规模Agent训练。",
       "source": "TradingView",
-      "published_at": "2026-12-07T11:34:46+08:00"
+      "published_at": "2026-12-08T05:48:30+08:00"
+    },
+    {
+      "name": "Sundar Pichai｜Alphabet CEO",
+      "title": "自 Gemini 4 发布以来",
+      "body": "Sundar Pichai：自 Gemini 4 发布以来，Google AI Ultra 订阅者数量翻了一番。",
+      "source": "indica News",
+      "published_at": "2026-12-07T21:24:37+08:00"
     }
   ]
 }
