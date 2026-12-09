@@ -1,52 +1,52 @@
 {
-  "issue": "026",
-  "date": "2026-12-09",
+  "issue": "027",
+  "date": "2026-12-10",
   "headline": {
-    "title": "Canva 推出新的 AI 代理，以防御 OpenAI 的业务",
-    "body": "Canva 推出新的 AI 代理，以防御 OpenAI 的业务。",
-    "source": "Bloomberg.com"
+    "title": "大晓机器人开源开悟世界模型 3.2",
+    "body": "大晓机器人开源开悟世界模型 3.2，首个为物理智能体原生设计的世界动作模型。",
+    "source": "智东西"
   },
   "updates": [
     {
       "tag": "AI动态",
-      "title": "亚马逊再次推出送货机器人",
-      "body": "亚马逊的新型送货机器人是更广泛地推进机器人、无人机领域的一部分。",
-      "source": "Ars Technica"
+      "title": "OpenAI为Dots智能体推出专属邮箱",
+      "body": "OpenAI为Dots智能体推出专属邮箱，用户可直接通过邮件派发任务。",
+      "source": "新浪网"
     },
     {
       "tag": "产品应用",
-      "title": "微软总裁称美国议员梦游人工智能“灾难”",
-      "body": "微软总裁称美国议员梦游人工智能“灾难”。",
-      "source": "Financial Times"
+      "title": "英伟达DOCA技术助手上线SkillHub",
+      "body": "英伟达DOCA技术助手上线SkillHub：AI智能体技能引入DOCA应用开发流程。",
+      "source": "超能网"
     },
     {
       "tag": "前沿科技",
-      "title": "谷歌推出用于生成、编辑图像的更新人工智能模型",
-      "body": "谷歌首次推出用于生成、编辑图像的更新人工智能模型。",
-      "source": "Bloomberg.com"
+      "title": "谷歌推出Gemini “Minis”虚拟同事",
+      "body": "谷歌推出Gemini “Minis”虚拟同事，补齐智能体产品短板。",
+      "source": "新浪财经"
     }
   ],
   "leaders": [
     {
       "name": "黄仁勋｜英伟达CEO",
-      "title": "就因为害怕开源模型",
-      "body": "网络炸锅，Anthropic CEO承认“幕后推动”AI法案，网友质疑“抹黑英伟达和黄仁勋，就因为害怕开源模型”。",
-      "source": "36Kr",
-      "published_at": "2026-12-07T18:58:00+08:00"
+      "title": "开源先驱 ESR 称英伟达黄仁勋被打压背后",
+      "body": "开源先驱 ESR 称英伟达黄仁勋被打压背后，是触动了 AI 巨头的蛋糕。",
+      "source": "IT之家",
+      "published_at": "2026-12-09T10:38:00+08:00"
     },
     {
-      "name": "梁文锋｜DeepSeek创始人",
-      "title": "梁文锋署名DeepSeek发新论文",
-      "body": "梁文锋署名DeepSeek发新论文，剑指大规模Agent训练。",
-      "source": "TradingView",
-      "published_at": "2026-12-08T05:48:30+08:00"
+      "name": "李飞飞｜AI科学家",
+      "title": "AMD确认：明年初开源李飞飞世界模型",
+      "body": "AMD确认：明年初开源李飞飞世界模型。",
+      "source": "国际金融报",
+      "published_at": "2026-12-09T13:08:00+08:00"
     },
     {
-      "name": "Sundar Pichai｜Alphabet CEO",
-      "title": "自 Gemini 4 发布以来",
-      "body": "Sundar Pichai：自 Gemini 4 发布以来，Google AI Ultra 订阅者数量翻了一番。",
-      "source": "indica News",
-      "published_at": "2026-12-07T21:24:37+08:00"
+      "name": "苏姿丰｜AMD CEO",
+      "title": "苏姿丰AMD明年初开源李飞飞世界模型Atlas",
+      "body": "苏姿丰宣布AMD明年初开源李飞飞世界模型Atlas。",
+      "source": "新浪网",
+      "published_at": "2026-12-09T11:59:00+08:00"
     }
   ]
 }

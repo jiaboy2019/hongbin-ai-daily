@@ -1,5 +1,5 @@
 {
-  "last_issue": 26,
+  "last_issue": 27,
   "items": [
     {
       "key": "2d093e89461704ab14bd",
@@ -1790,6 +1790,41 @@
       "key": "4c444a5a90d4c57eec6c",
       "title": "Google AI Ultra Subscribers Double Since Gemini 4 Launch: Sundar Pichai",
       "date": "2026-12-09"
+    },
+    {
+      "key": "d6987563bf31b14f3116",
+      "title": "大晓机器人开源开悟世界模型 3.2，首个为物理智能体原生设计的世界动作模型",
+      "date": "2026-12-10"
+    },
+    {
+      "key": "8886253216641a4cd94b",
+      "title": "OpenAI为Dots智能体推出专属邮箱，用户可直接通过邮件派发任务",
+      "date": "2026-12-10"
+    },
+    {
+      "key": "719751e8baffaed8105a",
+      "title": "英伟达DOCA技术助手上线SkillHub：AI智能体技能引入DOCA应用开发流程",
+      "date": "2026-12-10"
+    },
+    {
+      "key": "0daa9c513defe009d149",
+      "title": "谷歌推出Gemini “Minis”虚拟同事，补齐智能体产品短板",
+      "date": "2026-12-10"
+    },
+    {
+      "key": "33f53789a0822a0778bd",
+      "title": "开源先驱 ESR 称英伟达黄仁勋被打压背后，是触动了 AI 巨头的蛋糕",
+      "date": "2026-12-10"
+    },
+    {
+      "key": "7cd7e2642d9bfa605441",
+      "title": "AMD确认：明年初开源李飞飞世界模型",
+      "date": "2026-12-10"
+    },
+    {
+      "key": "c997013fce07e9033925",
+      "title": "苏姿丰宣布AMD明年初开源李飞飞世界模型Atlas",
+      "date": "2026-12-10"
     }
   ]
 }
