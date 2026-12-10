@@ -1,5 +1,5 @@
 {
-  "last_issue": 27,
+  "last_issue": 28,
   "items": [
     {
       "key": "2d093e89461704ab14bd",
@@ -1825,6 +1825,41 @@
       "key": "c997013fce07e9033925",
       "title": "苏姿丰宣布AMD明年初开源李飞飞世界模型Atlas",
       "date": "2026-12-10"
+    },
+    {
+      "key": "914ab80081c054458ae4",
+      "title": "百度发布“企业智能体五级落地模型”",
+      "date": "2026-12-11"
+    },
+    {
+      "key": "2ac2dcbf362a42c78947",
+      "title": "Meta首席AI官：Muse Ember 1.1模型上线仅两天便升至OpenRouter模型排行榜第二位",
+      "date": "2026-12-11"
+    },
+    {
+      "key": "a246dcc3113e3b3f539b",
+      "title": "Google推出Gemini Transcribe模型，支持实时音频和批量音频处理",
+      "date": "2026-12-11"
+    },
+    {
+      "key": "7d37f203f7e290845886",
+      "title": "百度智能云超级智能体大会发布五级能力模型",
+      "date": "2026-12-11"
+    },
+    {
+      "key": "ccbec9e3387fb724cd67",
+      "title": "音乐出版商提交补充诉状，指控 Anthropic CEO 阿莫迪亲自批准下载盗版书籍用于 AI 训练",
+      "date": "2026-12-11"
+    },
+    {
+      "key": "738a0a5f277c2217bc0a",
+      "title": "李飞飞世界模型技术报告公开，宣布开源",
+      "date": "2026-12-11"
+    },
+    {
+      "key": "16f6fc2cbef8f9f814b5",
+      "title": "把田野搬进模型里，AMD 计划明年初开源Atlas 世界模型|World Labs|Atlas|AMD|苏姿丰|李飞飞_新浪新闻",
+      "date": "2026-12-11"
     }
   ]
 }

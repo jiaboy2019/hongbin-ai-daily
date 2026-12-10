@@ -1,52 +1,52 @@
 {
-  "issue": "027",
-  "date": "2026-12-10",
+  "issue": "028",
+  "date": "2026-12-11",
   "headline": {
-    "title": "大晓机器人开源开悟世界模型 3.2",
-    "body": "大晓机器人开源开悟世界模型 3.2，首个为物理智能体原生设计的世界动作模型。",
-    "source": "智东西"
+    "title": "百度发布“企业智能体五级落地模型”",
+    "body": "百度发布“企业智能体五级落地模型”。",
+    "source": "中国青年网"
   },
   "updates": [
     {
       "tag": "AI动态",
-      "title": "OpenAI为Dots智能体推出专属邮箱",
-      "body": "OpenAI为Dots智能体推出专属邮箱，用户可直接通过邮件派发任务。",
-      "source": "新浪网"
+      "title": "Meta首席AI官",
+      "body": "Meta首席AI官。",
+      "source": "大河财立方"
     },
     {
       "tag": "产品应用",
-      "title": "英伟达DOCA技术助手上线SkillHub",
-      "body": "英伟达DOCA技术助手上线SkillHub：AI智能体技能引入DOCA应用开发流程。",
-      "source": "超能网"
+      "title": "支持实时音频和批量音频处理",
+      "body": "Google推出Gemini Transcribe模型，支持实时音频和批量音频处理。",
+      "source": "Unite.AI"
     },
     {
       "tag": "前沿科技",
-      "title": "谷歌推出Gemini “Minis”虚拟同事",
-      "body": "谷歌推出Gemini “Minis”虚拟同事，补齐智能体产品短板。",
-      "source": "新浪财经"
+      "title": "百度智能云超级智能体大会发布五级能力模型",
+      "body": "百度智能云超级智能体大会发布五级能力模型。",
+      "source": "广东新闻"
     }
   ],
   "leaders": [
     {
-      "name": "黄仁勋｜英伟达CEO",
-      "title": "开源先驱 ESR 称英伟达黄仁勋被打压背后",
-      "body": "开源先驱 ESR 称英伟达黄仁勋被打压背后，是触动了 AI 巨头的蛋糕。",
+      "name": "阿莫迪｜Anthropic CEO",
+      "title": "音乐出版商提交补充诉状",
+      "body": "音乐出版商提交补充诉状，指控 Anthropic CEO 阿莫迪亲自批准下载盗版书籍用于 AI 训练。",
       "source": "IT之家",
-      "published_at": "2026-12-09T10:38:00+08:00"
+      "published_at": "2026-12-10T14:34:13+08:00"
     },
     {
       "name": "李飞飞｜AI科学家",
-      "title": "AMD确认：明年初开源李飞飞世界模型",
-      "body": "AMD确认：明年初开源李飞飞世界模型。",
-      "source": "国际金融报",
-      "published_at": "2026-12-09T13:08:00+08:00"
+      "title": "李飞飞世界模型技术报告公开，宣布开源",
+      "body": "李飞飞世界模型技术报告公开，宣布开源。",
+      "source": "创业邦",
+      "published_at": "2026-12-09T11:11:54+08:00"
     },
     {
       "name": "苏姿丰｜AMD CEO",
-      "title": "苏姿丰AMD明年初开源李飞飞世界模型Atlas",
-      "body": "苏姿丰宣布AMD明年初开源李飞飞世界模型Atlas。",
+      "title": "把田野搬进模型里",
+      "body": "把田野搬进模型里。",
       "source": "新浪网",
-      "published_at": "2026-12-09T11:59:00+08:00"
+      "published_at": "2026-12-09T08:18:00+08:00"
     }
   ]
 }
