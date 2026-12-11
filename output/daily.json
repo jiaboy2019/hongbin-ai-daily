@@ -1,52 +1,52 @@
 {
-  "issue": "028",
-  "date": "2026-12-11",
+  "issue": "029",
+  "date": "2026-12-12",
   "headline": {
-    "title": "百度发布“企业智能体五级落地模型”",
-    "body": "百度发布“企业智能体五级落地模型”。",
-    "source": "中国青年网"
+    "title": "模型已能自主完成部分研发工作下一代模型推迟训练- AI 人工智能",
+    "body": "Anthropic上调AI风险评估：模型已能自主完成部分研发工作下一代模型推迟训练- AI 人工智能。",
+    "source": "cnBeta.COM"
   },
   "updates": [
     {
       "tag": "AI动态",
-      "title": "Meta首席AI官",
-      "body": "Meta首席AI官。",
-      "source": "大河财立方"
-    },
-    {
-      "tag": "产品应用",
-      "title": "支持实时音频和批量音频处理",
-      "body": "Google推出Gemini Transcribe模型，支持实时音频和批量音频处理。",
+      "title": "原生支持音频和视频感知",
+      "body": "OpenAI 推出 GPT-6.3 Astra，原生支持音频和视频感知。",
       "source": "Unite.AI"
     },
     {
+      "tag": "产品应用",
+      "title": "宇树开源RobotSkills",
+      "body": "宇树开源RobotSkills：接入Agent即可让机器人自主完成绘画、下棋等任务。",
+      "source": "凤凰网科技"
+    },
+    {
       "tag": "前沿科技",
-      "title": "百度智能云超级智能体大会发布五级能力模型",
-      "body": "百度智能云超级智能体大会发布五级能力模型。",
-      "source": "广东新闻"
+      "title": "宇树开源机器人技能框架",
+      "body": "一句话让机器人学会画画、下棋！宇树开源机器人技能框架：无需训练模型。",
+      "source": "驱动之家"
     }
   ],
   "leaders": [
     {
+      "name": "王兴兴｜宇树科技创始人",
+      "title": "宇树科技王兴兴：机器人未来可能免费提供服务",
+      "body": "宇树科技王兴兴：机器人未来可能免费提供服务。",
+      "source": "旅日侨网",
+      "published_at": "2026-12-11T21:57:59+08:00"
+    },
+    {
+      "name": "黄仁勋｜英伟达CEO",
+      "title": "Anthropic CEO：黄仁勋不懂AI",
+      "body": "Anthropic CEO：黄仁勋不懂AI。",
+      "source": "凤凰网",
+      "published_at": "2026-12-11T12:09:36+08:00"
+    },
+    {
       "name": "阿莫迪｜Anthropic CEO",
-      "title": "音乐出版商提交补充诉状",
-      "body": "音乐出版商提交补充诉状，指控 Anthropic CEO 阿莫迪亲自批准下载盗版书籍用于 AI 训练。",
-      "source": "IT之家",
-      "published_at": "2026-12-10T14:34:13+08:00"
-    },
-    {
-      "name": "李飞飞｜AI科学家",
-      "title": "李飞飞世界模型技术报告公开，宣布开源",
-      "body": "李飞飞世界模型技术报告公开，宣布开源。",
-      "source": "创业邦",
-      "published_at": "2026-12-09T11:11:54+08:00"
-    },
-    {
-      "name": "苏姿丰｜AMD CEO",
-      "title": "把田野搬进模型里",
-      "body": "把田野搬进模型里。",
+      "title": "当 AI 算力曲线成直线",
+      "body": "当 AI 算力曲线成直线。",
       "source": "新浪网",
-      "published_at": "2026-12-09T08:18:00+08:00"
+      "published_at": "2026-12-11T06:38:00+08:00"
     }
   ]
 }
