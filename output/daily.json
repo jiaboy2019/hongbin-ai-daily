@@ -1,52 +1,52 @@
 {
-  "issue": "029",
-  "date": "2026-12-12",
+  "issue": "030",
+  "date": "2026-12-13",
   "headline": {
-    "title": "模型已能自主完成部分研发工作下一代模型推迟训练- AI 人工智能",
-    "body": "Anthropic上调AI风险评估：模型已能自主完成部分研发工作下一代模型推迟训练- AI 人工智能。",
-    "source": "cnBeta.COM"
+    "title": "Tibo承诺「连续28天发布或重置」",
+    "body": "刚刚，Tibo承诺「连续28天发布或重置」，OpenAI遭遇信任危机。",
+    "source": "36氪"
   },
   "updates": [
     {
       "tag": "AI动态",
-      "title": "原生支持音频和视频感知",
-      "body": "OpenAI 推出 GPT-6.3 Astra，原生支持音频和视频感知。",
-      "source": "Unite.AI"
+      "title": "AI开发者大会技术亮点全解析",
+      "body": "AI开发者大会技术亮点全解析：新一代多模态模型与智能体开发框架革新。",
+      "source": "Baidu AI Cloud"
     },
     {
       "tag": "产品应用",
-      "title": "宇树开源RobotSkills",
-      "body": "宇树开源RobotSkills：接入Agent即可让机器人自主完成绘画、下棋等任务。",
-      "source": "凤凰网科技"
+      "title": "Anthropic遭早期投资者指责",
+      "body": "Anthropic遭早期投资者指责：将利润置于安全之上。",
+      "source": "36氪"
     },
     {
       "tag": "前沿科技",
-      "title": "宇树开源机器人技能框架",
-      "body": "一句话让机器人学会画画、下棋！宇树开源机器人技能框架：无需训练模型。",
-      "source": "驱动之家"
+      "title": "英伟达退出气候组织",
+      "body": "英伟达退出气候组织，引发对人工智能碳排放的担忧。",
+      "source": "新浪网"
     }
   ],
   "leaders": [
     {
-      "name": "王兴兴｜宇树科技创始人",
-      "title": "宇树科技王兴兴：机器人未来可能免费提供服务",
-      "body": "宇树科技王兴兴：机器人未来可能免费提供服务。",
-      "source": "旅日侨网",
-      "published_at": "2026-12-11T21:57:59+08:00"
+      "name": "梁文锋｜DeepSeek创始人",
+      "title": "DeepSeek和梁文锋双万亿",
+      "body": "DeepSeek和梁文锋双万亿，取决于这两张底牌。",
+      "source": "36氪",
+      "published_at": "2026-12-11T16:12:01+08:00"
+    },
+    {
+      "name": "Sam Altman｜OpenAI CEO",
+      "title": "南非力争成为人工智能领导者",
+      "body": "拉马福萨会晤OpenAI首席执行官萨姆·阿尔特曼，南非力争成为人工智能领导者。",
+      "source": "The Citizen",
+      "published_at": "2026-12-12T23:57:56+08:00"
     },
     {
       "name": "黄仁勋｜英伟达CEO",
-      "title": "Anthropic CEO：黄仁勋不懂AI",
-      "body": "Anthropic CEO：黄仁勋不懂AI。",
-      "source": "凤凰网",
-      "published_at": "2026-12-11T12:09:36+08:00"
-    },
-    {
-      "name": "阿莫迪｜Anthropic CEO",
-      "title": "当 AI 算力曲线成直线",
-      "body": "当 AI 算力曲线成直线。",
-      "source": "新浪网",
-      "published_at": "2026-12-11T06:38:00+08:00"
+      "title": "英伟达将保留AI云系统所有权",
+      "body": "黄仁勋：英伟达将保留AI云系统所有权，应对芯片出口管制。",
+      "source": "人工智能",
+      "published_at": "2026-12-11T08:16:00+08:00"
     }
   ]
 }

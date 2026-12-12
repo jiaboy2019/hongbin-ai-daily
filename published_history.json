@@ -1,5 +1,5 @@
 {
-  "last_issue": 29,
+  "last_issue": 30,
   "items": [
     {
       "key": "2d093e89461704ab14bd",
@@ -1895,6 +1895,41 @@
       "key": "1e37207ec248753bd1f3",
       "title": "当 AI 算力曲线成直线，时代周刊把年度人物给了实验室创始人|Anthropic|阿莫迪|时代|年度人物|AI_新浪新闻",
       "date": "2026-12-12"
+    },
+    {
+      "key": "77df1161d80b19f6b3af",
+      "title": "刚刚，Tibo承诺「连续28天发布或重置」，OpenAI遭遇信任危机",
+      "date": "2026-12-13"
+    },
+    {
+      "key": "cc308564d76bbdbacdcd",
+      "title": "AI开发者大会技术亮点全解析：新一代多模态模型与智能体开发框架革新",
+      "date": "2026-12-13"
+    },
+    {
+      "key": "d96bf17495a134fb9f5d",
+      "title": "Anthropic遭早期投资者指责：将利润置于安全之上",
+      "date": "2026-12-13"
+    },
+    {
+      "key": "d0f7ad43e94405a9cb83",
+      "title": "英伟达退出气候组织，引发对人工智能碳排放的担忧",
+      "date": "2026-12-13"
+    },
+    {
+      "key": "94612943df0fc0aff86a",
+      "title": "DeepSeek和梁文锋双万亿，取决于这两张底牌",
+      "date": "2026-12-13"
+    },
+    {
+      "key": "3b7a90e5a809de65ec21",
+      "title": "Ramaphosa meets OpenAI CEO Sam Altman as SA targets AI leadership",
+      "date": "2026-12-13"
+    },
+    {
+      "key": "61860224fb569998a95d",
+      "title": "黄仁勋：英伟达将保留AI云系统所有权，应对芯片出口管制",
+      "date": "2026-12-13"
     }
   ]
 }
