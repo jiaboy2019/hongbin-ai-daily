@@ -1,52 +1,52 @@
 {
-  "issue": "030",
-  "date": "2026-12-13",
+  "issue": "031",
+  "date": "2026-12-14",
   "headline": {
-    "title": "Tibo承诺「连续28天发布或重置」",
-    "body": "刚刚，Tibo承诺「连续28天发布或重置」，OpenAI遭遇信任危机。",
-    "source": "36氪"
+    "title": "OpenAI发布新款旗舰模型，未来将聚焦通用模型",
+    "body": "OpenAI发布新款旗舰模型，未来将聚焦通用模型。",
+    "source": "三易生活"
   },
   "updates": [
     {
       "tag": "AI动态",
-      "title": "AI开发者大会技术亮点全解析",
-      "body": "AI开发者大会技术亮点全解析：新一代多模态模型与智能体开发框架革新。",
-      "source": "Baidu AI Cloud"
+      "title": "AI应用层的生存指南",
+      "body": "DeepSeek Flash落地、Meta开源816B、芯片涨价：AI应用层的生存指南。",
+      "source": "CSDN"
     },
     {
       "tag": "产品应用",
-      "title": "Anthropic遭早期投资者指责",
-      "body": "Anthropic遭早期投资者指责：将利润置于安全之上。",
-      "source": "36氪"
+      "title": "华为今年营收有望突破万亿元",
+      "body": "华为今年营收有望突破万亿元，昇腾芯片给国产AI带来什么？｜唠会科。",
+      "source": "新浪网"
     },
     {
       "tag": "前沿科技",
-      "title": "英伟达退出气候组织",
-      "body": "英伟达退出气候组织，引发对人工智能碳排放的担忧。",
-      "source": "新浪网"
+      "title": "开源模型加速落地",
+      "body": "AI智能体爆发前夜：语音交互成标配，开源模型加速落地。",
+      "source": "CSDN"
     }
   ],
   "leaders": [
     {
-      "name": "梁文锋｜DeepSeek创始人",
-      "title": "DeepSeek和梁文锋双万亿",
-      "body": "DeepSeek和梁文锋双万亿，取决于这两张底牌。",
-      "source": "36氪",
-      "published_at": "2026-12-11T16:12:01+08:00"
-    },
-    {
-      "name": "Sam Altman｜OpenAI CEO",
-      "title": "南非力争成为人工智能领导者",
-      "body": "拉马福萨会晤OpenAI首席执行官萨姆·阿尔特曼，南非力争成为人工智能领导者。",
-      "source": "The Citizen",
-      "published_at": "2026-12-12T23:57:56+08:00"
-    },
-    {
       "name": "黄仁勋｜英伟达CEO",
-      "title": "英伟达将保留AI云系统所有权",
-      "body": "黄仁勋：英伟达将保留AI云系统所有权，应对芯片出口管制。",
-      "source": "人工智能",
-      "published_at": "2026-12-11T08:16:00+08:00"
+      "title": "英伟达从卖GPU转向租服务器",
+      "body": "英伟达从卖GPU转向租服务器：黄仁勋公布全新AI基础设施供应模式。",
+      "source": "富途牛牛",
+      "published_at": "2026-12-13T10:04:47+08:00"
+    },
+    {
+      "name": "杨立昆｜AI科学家",
+      "title": "AI失控事件可通过工程改进预防",
+      "body": "杨立昆：AI失控事件可通过工程改进预防，AMI Labs将于近期推出首款产品。",
+      "source": "TradingView",
+      "published_at": "2026-12-13T04:34:25+08:00"
+    },
+    {
+      "name": "奥尔特曼｜OpenAI CEO",
+      "title": "时隔 24 天火速迭代补课",
+      "body": "OpenAI 奥尔特曼直言“大家对 6.2 系列 AI 有些不满”，时隔 24 天火速迭代补课。",
+      "source": "IT之家",
+      "published_at": "2026-12-12T10:06:06+08:00"
     }
   ]
 }
