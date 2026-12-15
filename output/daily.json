@@ -1,52 +1,52 @@
 {
-  "issue": "031",
-  "date": "2026-12-14",
+  "issue": "032",
+  "date": "2026-12-15",
   "headline": {
-    "title": "OpenAI发布新款旗舰模型，未来将聚焦通用模型",
-    "body": "OpenAI发布新款旗舰模型，未来将聚焦通用模型。",
-    "source": "三易生活"
+    "title": "支持更广泛的人工智能采用",
+    "body": "艾睿电子 (Arrow Electronics) 宣布与 Google Cloud 达成全球协议，支持更广泛的人工智能采用。",
+    "source": "Financial Times"
   },
   "updates": [
     {
       "tag": "AI动态",
-      "title": "AI应用层的生存指南",
-      "body": "DeepSeek Flash落地、Meta开源816B、芯片涨价：AI应用层的生存指南。",
-      "source": "CSDN"
+      "title": "据报道，英伟达暂停向中国出口人工智能芯片",
+      "body": "据报道，英伟达暂停向中国出口人工智能芯片。",
+      "source": "TechCrunch"
     },
     {
       "tag": "产品应用",
-      "title": "华为今年营收有望突破万亿元",
-      "body": "华为今年营收有望突破万亿元，昇腾芯片给国产AI带来什么？｜唠会科。",
-      "source": "新浪网"
+      "title": "韩国推出免费人工智能服务挑战ChatGPT",
+      "body": "韩国推出免费人工智能服务挑战ChatGPT。",
+      "source": "Financial Times"
     },
     {
       "tag": "前沿科技",
-      "title": "开源模型加速落地",
-      "body": "AI智能体爆发前夜：语音交互成标配，开源模型加速落地。",
-      "source": "CSDN"
+      "title": "谷歌最新的人工智能模型让我脱掉自拍",
+      "body": "借助 Google 的 Nano Banana 3。",
+      "source": "WIRED"
     }
   ],
   "leaders": [
     {
-      "name": "黄仁勋｜英伟达CEO",
-      "title": "英伟达从卖GPU转向租服务器",
-      "body": "英伟达从卖GPU转向租服务器：黄仁勋公布全新AI基础设施供应模式。",
-      "source": "富途牛牛",
-      "published_at": "2026-12-13T10:04:47+08:00"
+      "name": "Sundar Pichai｜Alphabet CEO",
+      "title": "谷歌 Gemini 用户突破 10 亿",
+      "body": "谷歌 Gemini 用户突破 10 亿，Sundar Pichai 在 Pixel 11 发布前透露更多信息。",
+      "source": "Industry Odisha",
+      "published_at": "2026-12-14T08:00:05+08:00"
     },
     {
-      "name": "杨立昆｜AI科学家",
-      "title": "AI失控事件可通过工程改进预防",
-      "body": "杨立昆：AI失控事件可通过工程改进预防，AMI Labs将于近期推出首款产品。",
-      "source": "TradingView",
-      "published_at": "2026-12-13T04:34:25+08:00"
+      "name": "纳德拉｜微软CEO",
+      "title": "买断核心研发、千亿狂飙 AI",
+      "body": "买断核心研发、千亿狂飙 AI：纳德拉刚立下“1 小时恢复”死命令，微软云转头又崩 11 小时。",
+      "source": "36Kr",
+      "published_at": "2026-12-15T00:52:00+08:00"
     },
     {
       "name": "奥尔特曼｜OpenAI CEO",
-      "title": "时隔 24 天火速迭代补课",
-      "body": "OpenAI 奥尔特曼直言“大家对 6.2 系列 AI 有些不满”，时隔 24 天火速迭代补课。",
-      "source": "IT之家",
-      "published_at": "2026-12-12T10:06:06+08:00"
+      "title": "OpenAI 进入第三发展阶段",
+      "body": "OpenAI首席执行官兼联合创始人山姆 · 奥尔特曼： OpenAI 进入第三发展阶段，让 AI 普及、易用且安全。",
+      "source": "信息化观察网",
+      "published_at": "2026-12-14T10:19:29+08:00"
     }
   ]
 }
