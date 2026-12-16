@@ -1,5 +1,5 @@
 {
-  "last_issue": 32,
+  "last_issue": 33,
   "items": [
     {
       "key": "2d093e89461704ab14bd",
@@ -2000,6 +2000,41 @@
       "key": "f7617fc51170312b03fe",
       "title": "OpenAI首席执行官兼联合创始人山姆 · 奥尔特曼： OpenAI 进入第三发展阶段，让 AI 普及、易用且安全",
       "date": "2026-12-15"
+    },
+    {
+      "key": "4656cecf7d1a3a4a9881",
+      "title": "What is OpenAI's Skydive, and how does it let ChatGPT run your computer?",
+      "date": "2026-12-16"
+    },
+    {
+      "key": "20cd06a54ba476725b68",
+      "title": "Anthropic：人类无法再跟上AI发展的时代已经来临",
+      "date": "2026-12-16"
+    },
+    {
+      "key": "cc7a5c55aba0cc51bea0",
+      "title": "AI agents are running into a busywork problem",
+      "date": "2026-12-16"
+    },
+    {
+      "key": "33aec81fab11525a7d19",
+      "title": "What Robotics Experts Think of Tesla’s Optimus Robot",
+      "date": "2026-12-16"
+    },
+    {
+      "key": "991d53370e6a63a1a679",
+      "title": "黄仁勋最看重指标被超越！OpenAI自研芯片跑分惊人：能效达NVIDIA 17倍",
+      "date": "2026-12-16"
+    },
+    {
+      "key": "8c8df01c3158586ae303",
+      "title": "Anthropic 加码生物科研 AI，CEO 阿莫迪深度参与",
+      "date": "2026-12-16"
+    },
+    {
+      "key": "258b2ad6cb4e6a57730e",
+      "title": "Codex和Claude Code都跑偏了，前OpenAI研究员称Jev出现前AI世界是个悲剧",
+      "date": "2026-12-16"
     }
   ]
 }

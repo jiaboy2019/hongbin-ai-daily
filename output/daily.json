@@ -1,52 +1,52 @@
 {
-  "issue": "032",
-  "date": "2026-12-15",
+  "issue": "033",
+  "date": "2026-12-16",
   "headline": {
-    "title": "支持更广泛的人工智能采用",
-    "body": "艾睿电子 (Arrow Electronics) 宣布与 Google Cloud 达成全球协议，支持更广泛的人工智能采用。",
-    "source": "Financial Times"
+    "title": "OpenAI 的 Skydive 是什么",
+    "body": "OpenAI 的 Skydive 是什么？它如何让 ChatGPT 运行您的计算机。",
+    "source": "Reuters"
   },
   "updates": [
     {
       "tag": "AI动态",
-      "title": "据报道，英伟达暂停向中国出口人工智能芯片",
-      "body": "据报道，英伟达暂停向中国出口人工智能芯片。",
-      "source": "TechCrunch"
+      "title": "Anthropic",
+      "body": "Anthropic：人类无法再跟上AI发展的时代已经来临。",
+      "source": "BBC"
     },
     {
       "tag": "产品应用",
-      "title": "韩国推出免费人工智能服务挑战ChatGPT",
-      "body": "韩国推出免费人工智能服务挑战ChatGPT。",
-      "source": "Financial Times"
+      "title": "人工智能代理遇到了忙碌的问题",
+      "body": "人工智能代理群已经完成了令人难以置信的事情，但很难说他们实际上完成了多少。",
+      "source": "TechCrunch"
     },
     {
       "tag": "前沿科技",
-      "title": "谷歌最新的人工智能模型让我脱掉自拍",
-      "body": "借助 Google 的 Nano Banana 3。",
-      "source": "WIRED"
+      "title": "机器人专家对特斯拉擎天柱机器人的看法",
+      "body": "机器人专家对特斯拉擎天柱机器人的看法。",
+      "source": "IEEE Spectrum"
     }
   ],
   "leaders": [
     {
-      "name": "Sundar Pichai｜Alphabet CEO",
-      "title": "谷歌 Gemini 用户突破 10 亿",
-      "body": "谷歌 Gemini 用户突破 10 亿，Sundar Pichai 在 Pixel 11 发布前透露更多信息。",
-      "source": "Industry Odisha",
-      "published_at": "2026-12-14T08:00:05+08:00"
+      "name": "黄仁勋｜英伟达CEO",
+      "title": "黄仁勋最看重指标被超越",
+      "body": "黄仁勋最看重指标被超越！OpenAI自研芯片跑分惊人：能效达NVIDIA 17倍。",
+      "source": "驱动之家",
+      "published_at": "2026-12-16T11:13:00+08:00"
     },
     {
-      "name": "纳德拉｜微软CEO",
-      "title": "买断核心研发、千亿狂飙 AI",
-      "body": "买断核心研发、千亿狂飙 AI：纳德拉刚立下“1 小时恢复”死命令，微软云转头又崩 11 小时。",
+      "name": "阿莫迪｜Anthropic CEO",
+      "title": "Anthropic 加码生物科研 AI",
+      "body": "Anthropic 加码生物科研 AI，CEO 阿莫迪深度参与。",
+      "source": "IT之家",
+      "published_at": "2026-12-16T08:02:07+08:00"
+    },
+    {
+      "name": "AI｜AI相关从业者",
+      "title": "Codex和Claude Code都跑偏了",
+      "body": "Codex和Claude Code都跑偏了，前OpenAI研究员称Jev出现前AI世界是个悲剧。",
       "source": "36Kr",
-      "published_at": "2026-12-15T00:52:00+08:00"
-    },
-    {
-      "name": "奥尔特曼｜OpenAI CEO",
-      "title": "OpenAI 进入第三发展阶段",
-      "body": "OpenAI首席执行官兼联合创始人山姆 · 奥尔特曼： OpenAI 进入第三发展阶段，让 AI 普及、易用且安全。",
-      "source": "信息化观察网",
-      "published_at": "2026-12-14T10:19:29+08:00"
+      "published_at": "2026-12-14T17:54:30+08:00"
     }
   ]
 }
