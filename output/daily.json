@@ -1,52 +1,52 @@
 {
-  "issue": "033",
-  "date": "2026-12-16",
+  "issue": "034",
+  "date": "2026-12-17",
   "headline": {
-    "title": "OpenAI 的 Skydive 是什么",
-    "body": "OpenAI 的 Skydive 是什么？它如何让 ChatGPT 运行您的计算机。",
-    "source": "Reuters"
+    "title": "谷歌发布网络安全AI模型Gemini Titanium",
+    "body": "谷歌发布网络安全AI模型Gemini Titanium，48小时发现超100个零日漏洞，暂不向公众开放。",
+    "source": "凤凰网科技"
   },
   "updates": [
     {
       "tag": "AI动态",
-      "title": "Anthropic",
-      "body": "Anthropic：人类无法再跟上AI发展的时代已经来临。",
-      "source": "BBC"
+      "title": "苹果与美光宣布85亿美元合作",
+      "body": "苹果与美光宣布85亿美元合作。",
+      "source": "www.mrjjxw.com"
     },
     {
       "tag": "产品应用",
-      "title": "人工智能代理遇到了忙碌的问题",
-      "body": "人工智能代理群已经完成了令人难以置信的事情，但很难说他们实际上完成了多少。",
-      "source": "TechCrunch"
+      "title": "英伟达发布TLP表格语言预测模型",
+      "body": "英伟达发布TLP表格语言预测模型：让大模型真正“看懂”结构化数据。",
+      "source": "SmartHey"
     },
     {
       "tag": "前沿科技",
-      "title": "机器人专家对特斯拉擎天柱机器人的看法",
-      "body": "机器人专家对特斯拉擎天柱机器人的看法。",
-      "source": "IEEE Spectrum"
+      "title": "要求暂停训练新AI模型",
+      "body": "美国四州起诉OpenAI等公司，要求暂停训练新AI模型。",
+      "source": "TradingView"
     }
   ],
   "leaders": [
     {
       "name": "黄仁勋｜英伟达CEO",
-      "title": "黄仁勋最看重指标被超越",
-      "body": "黄仁勋最看重指标被超越！OpenAI自研芯片跑分惊人：能效达NVIDIA 17倍。",
-      "source": "驱动之家",
-      "published_at": "2026-12-16T11:13:00+08:00"
-    },
-    {
-      "name": "阿莫迪｜Anthropic CEO",
-      "title": "Anthropic 加码生物科研 AI",
-      "body": "Anthropic 加码生物科研 AI，CEO 阿莫迪深度参与。",
-      "source": "IT之家",
-      "published_at": "2026-12-16T08:02:07+08:00"
+      "title": "Anthropic CEO达里奥",
+      "body": "Anthropic CEO达里奥：黄仁勋和扎克伯格不懂AI本质。",
+      "source": "智东西",
+      "published_at": "2026-12-16T23:15:02+08:00"
     },
     {
       "name": "AI｜AI相关从业者",
-      "title": "Codex和Claude Code都跑偏了",
-      "body": "Codex和Claude Code都跑偏了，前OpenAI研究员称Jev出现前AI世界是个悲剧。",
-      "source": "36Kr",
-      "published_at": "2026-12-14T17:54:30+08:00"
+      "title": "OpenAI工程师谈AI代理开发复杂项目",
+      "body": "OpenAI工程师谈AI代理开发复杂项目：别指望靠一个提示词完成全部工作。",
+      "source": "디지털투데이",
+      "published_at": "2026-12-16T20:02:00+08:00"
+    },
+    {
+      "name": "Sam Altman｜OpenAI CEO",
+      "title": "OpenAI的萨姆·阿尔特曼与立法者会晤",
+      "body": "OpenAI的萨姆·阿尔特曼与立法者会晤，讨论人工智能的未来。",
+      "source": "Fox News",
+      "published_at": "2026-12-16T07:39:41+08:00"
     }
   ]
 }

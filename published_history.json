@@ -1,5 +1,5 @@
 {
-  "last_issue": 33,
+  "last_issue": 34,
   "items": [
     {
       "key": "2d093e89461704ab14bd",
@@ -2035,6 +2035,41 @@
       "key": "258b2ad6cb4e6a57730e",
       "title": "Codex和Claude Code都跑偏了，前OpenAI研究员称Jev出现前AI世界是个悲剧",
       "date": "2026-12-16"
+    },
+    {
+      "key": "acf7ebc0f2c38880f452",
+      "title": "谷歌发布网络安全AI模型Gemini Titanium，48小时发现超100个零日漏洞，暂不向公众开放",
+      "date": "2026-12-17"
+    },
+    {
+      "key": "3c8267347c311f18b5a2",
+      "title": "苹果与美光宣布85亿美元合作，美光涨近8%；谷歌发布最强网络安全AI模型Gemini Titanium｜全球科技早参",
+      "date": "2026-12-17"
+    },
+    {
+      "key": "c511e95c6e8a359b744a",
+      "title": "英伟达发布TLP表格语言预测模型：让大模型真正“看懂”结构化数据",
+      "date": "2026-12-17"
+    },
+    {
+      "key": "6f80a2e0d4b2ea837d23",
+      "title": "美国四州起诉OpenAI等公司，要求暂停训练新AI模型",
+      "date": "2026-12-17"
+    },
+    {
+      "key": "d6cbc598b7a7d2e3f901",
+      "title": "Anthropic CEO达里奥：黄仁勋和扎克伯格不懂AI本质",
+      "date": "2026-12-17"
+    },
+    {
+      "key": "08ef5724988b04f0494b",
+      "title": "OpenAI工程师谈AI代理开发复杂项目：别指望靠一个提示词完成全部工作",
+      "date": "2026-12-17"
+    },
+    {
+      "key": "decf2aa5be49c79b5108",
+      "title": "OpenAI’s Sam Altman meets with lawmakers on future of AI",
+      "date": "2026-12-17"
     }
   ]
 }
