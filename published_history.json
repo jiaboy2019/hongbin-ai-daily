@@ -1,5 +1,5 @@
 {
-  "last_issue": 34,
+  "last_issue": 35,
   "items": [
     {
       "key": "2d093e89461704ab14bd",
@@ -2070,6 +2070,41 @@
       "key": "decf2aa5be49c79b5108",
       "title": "OpenAI’s Sam Altman meets with lawmakers on future of AI",
       "date": "2026-12-17"
+    },
+    {
+      "key": "2b3427c8d168a019fcb6",
+      "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
+      "date": "2026-12-18"
+    },
+    {
+      "key": "0091d7b15f3ca7f1f934",
+      "title": "Anthropic rolls out dictation tool for desktop, expands language support",
+      "date": "2026-12-18"
+    },
+    {
+      "key": "a70b2a7f5302eb0ac457",
+      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+      "date": "2026-12-18"
+    },
+    {
+      "key": "083e09eb987bf8fd178d",
+      "title": "Could Hardwired Hardware Pause Frontier AI Development?",
+      "date": "2026-12-18"
+    },
+    {
+      "key": "dd3c1763810e38e4e5bd",
+      "title": "Google launches Gemini Titanium, Sundar Pichai says it is built for hardest security tasks",
+      "date": "2026-12-18"
+    },
+    {
+      "key": "84e4dbc121e20959e350",
+      "title": "MIT研究员：机器人瓶颈仍在控制环节，需借助仿真反复训练",
+      "date": "2026-12-18"
+    },
+    {
+      "key": "edc354d1a84ca78a0fa8",
+      "title": "卷入黄仁勋风波、资本退潮，英伟达还能当“AI界央行”吗？",
+      "date": "2026-12-18"
     }
   ]
 }

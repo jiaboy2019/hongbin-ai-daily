@@ -1,52 +1,52 @@
 {
-  "issue": "034",
-  "date": "2026-12-17",
+  "issue": "035",
+  "date": "2026-12-18",
   "headline": {
-    "title": "谷歌发布网络安全AI模型Gemini Titanium",
-    "body": "谷歌发布网络安全AI模型Gemini Titanium，48小时发现超100个零日漏洞，暂不向公众开放。",
-    "source": "凤凰网科技"
+    "title": "LG 为其 2027 款显示器推出软件",
+    "body": "借助 AIbyME，新显示器可以有一个专门用于聊天机器人的区域。",
+    "source": "Ars Technica"
   },
   "updates": [
     {
       "tag": "AI动态",
-      "title": "苹果与美光宣布85亿美元合作",
-      "body": "苹果与美光宣布85亿美元合作。",
-      "source": "www.mrjjxw.com"
+      "title": "Anthropic 推出桌面听写工具",
+      "body": "Anthropic 推出桌面听写工具，扩展语言支持。",
+      "source": "Reuters"
     },
     {
       "tag": "产品应用",
-      "title": "英伟达发布TLP表格语言预测模型",
-      "body": "英伟达发布TLP表格语言预测模型：让大模型真正“看懂”结构化数据。",
-      "source": "SmartHey"
+      "title": "据报道 OpenAI 推迟推出智能音箱",
+      "body": "OpenAI 取消了今年推出该小工具的计划。",
+      "source": "Ars Technica"
     },
     {
       "tag": "前沿科技",
-      "title": "要求暂停训练新AI模型",
-      "body": "美国四州起诉OpenAI等公司，要求暂停训练新AI模型。",
-      "source": "TradingView"
+      "title": "硬连线硬件能否暂停前沿人工智能的开发",
+      "body": "呼吁停止训练最强大的人工智能模型六个月。",
+      "source": "IEEE Spectrum"
     }
   ],
   "leaders": [
     {
-      "name": "黄仁勋｜英伟达CEO",
-      "title": "Anthropic CEO达里奥",
-      "body": "Anthropic CEO达里奥：黄仁勋和扎克伯格不懂AI本质。",
-      "source": "智东西",
-      "published_at": "2026-12-16T23:15:02+08:00"
+      "name": "Sundar Pichai｜Alphabet CEO",
+      "title": "谷歌推出 Gemini Titanium",
+      "body": "谷歌推出 Gemini Titanium，Sundar Pichai 表示它是为最艰巨的安全任务而打造的。",
+      "source": "India Today",
+      "published_at": "2026-12-17T11:05:56+08:00"
     },
     {
-      "name": "AI｜AI相关从业者",
-      "title": "OpenAI工程师谈AI代理开发复杂项目",
-      "body": "OpenAI工程师谈AI代理开发复杂项目：别指望靠一个提示词完成全部工作。",
+      "name": "MIT｜AI相关从业者",
+      "title": "机器人瓶颈仍在控制环节",
+      "body": "MIT研究员：机器人瓶颈仍在控制环节，需借助仿真反复训练。",
       "source": "디지털투데이",
-      "published_at": "2026-12-16T20:02:00+08:00"
+      "published_at": "2026-12-17T13:12:04+08:00"
     },
     {
-      "name": "Sam Altman｜OpenAI CEO",
-      "title": "OpenAI的萨姆·阿尔特曼与立法者会晤",
-      "body": "OpenAI的萨姆·阿尔特曼与立法者会晤，讨论人工智能的未来。",
-      "source": "Fox News",
-      "published_at": "2026-12-16T07:39:41+08:00"
+      "name": "黄仁勋｜英伟达CEO",
+      "title": "卷入黄仁勋风波、资本退潮",
+      "body": "卷入黄仁勋风波、资本退潮，英伟达还能当“AI界央行”吗。",
+      "source": "cnBeta.COM",
+      "published_at": "2026-12-17T16:49:00+08:00"
     }
   ]
 }
