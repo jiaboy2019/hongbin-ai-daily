@@ -1,5 +1,5 @@
 {
-  "last_issue": 35,
+  "last_issue": 36,
   "items": [
     {
       "key": "2d093e89461704ab14bd",
@@ -2105,6 +2105,41 @@
       "key": "edc354d1a84ca78a0fa8",
       "title": "卷入黄仁勋风波、资本退潮，英伟达还能当“AI界央行”吗？",
       "date": "2026-12-18"
+    },
+    {
+      "key": "2802392b42b0a650cd57",
+      "title": "智元联合创始人熊彦当选开放原子人形机器人开源社区工委会主席，三大方向引领开源生态建设",
+      "date": "2026-12-19"
+    },
+    {
+      "key": "8368cc07a540c09dcaae",
+      "title": "GPT周报｜豆包工作日活1200万；OpenAI发布电脑操作智能体Skydive；OpenAI新产品掀起唇语破译热",
+      "date": "2026-12-19"
+    },
+    {
+      "key": "54009a6b293f8edb9572",
+      "title": "OpenAI 推出 GPT-Live-1.2，支持全双工视频和 API 访问",
+      "date": "2026-12-19"
+    },
+    {
+      "key": "f4f1ae7b69896da981ab",
+      "title": "据CNBC：谷歌(GOOG.O)推出Gemini Helium AI模型，能够降低编码成本。",
+      "date": "2026-12-19"
+    },
+    {
+      "key": "9375cf22f0cd48aeb920",
+      "title": "黄仁勋向欧洲推销 AI，英伟达受关注",
+      "date": "2026-12-19"
+    },
+    {
+      "key": "f80d28df3f8deb845a3f",
+      "title": "OpenAI's Sam Altman has pushed Washington for AI rules since 2023",
+      "date": "2026-12-19"
+    },
+    {
+      "key": "18c752683ab891611a83",
+      "title": "清华教授现场点评马斯克：靠洪荒之力维持AI 股泡沫|Anthropic|马斯克|AI 股_新浪新闻",
+      "date": "2026-12-19"
     }
   ]
 }

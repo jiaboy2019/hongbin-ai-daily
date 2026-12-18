@@ -1,52 +1,52 @@
 {
-  "issue": "035",
-  "date": "2026-12-18",
+  "issue": "036",
+  "date": "2026-12-19",
   "headline": {
-    "title": "LG 为其 2027 款显示器推出软件",
-    "body": "借助 AIbyME，新显示器可以有一个专门用于聊天机器人的区域。",
-    "source": "Ars Technica"
+    "title": "智元联合创始人熊彦当选开放原子人形机器人开源社区工委会主席",
+    "body": "智元联合创始人熊彦当选开放原子人形机器人开源社区工委会主席，三大方向引领开源生态建设。",
+    "source": "36Kr"
   },
   "updates": [
     {
       "tag": "AI动态",
-      "title": "Anthropic 推出桌面听写工具",
-      "body": "Anthropic 推出桌面听写工具，扩展语言支持。",
-      "source": "Reuters"
+      "title": "OpenAI发布电脑操作智能体Skydive",
+      "body": "GPT周报｜豆包工作日活1200万。",
+      "source": "财新"
     },
     {
       "tag": "产品应用",
-      "title": "据报道 OpenAI 推迟推出智能音箱",
-      "body": "OpenAI 取消了今年推出该小工具的计划。",
-      "source": "Ars Technica"
+      "title": "OpenAI 推出 GPT-Live-1.2",
+      "body": "OpenAI 推出 GPT-Live-1.2，支持全双工视频和 API 访问。",
+      "source": "Unite.AI"
     },
     {
       "tag": "前沿科技",
-      "title": "硬连线硬件能否暂停前沿人工智能的开发",
-      "body": "呼吁停止训练最强大的人工智能模型六个月。",
-      "source": "IEEE Spectrum"
+      "title": "能够降低编码成本",
+      "body": "据CNBC：谷歌(GOOG.O)推出Gemini Helium AI模型，能够降低编码成本。",
+      "source": "富途牛牛"
     }
   ],
   "leaders": [
     {
-      "name": "Sundar Pichai｜Alphabet CEO",
-      "title": "谷歌推出 Gemini Titanium",
-      "body": "谷歌推出 Gemini Titanium，Sundar Pichai 表示它是为最艰巨的安全任务而打造的。",
-      "source": "India Today",
-      "published_at": "2026-12-17T11:05:56+08:00"
-    },
-    {
-      "name": "MIT｜AI相关从业者",
-      "title": "机器人瓶颈仍在控制环节",
-      "body": "MIT研究员：机器人瓶颈仍在控制环节，需借助仿真反复训练。",
-      "source": "디지털투데이",
-      "published_at": "2026-12-17T13:12:04+08:00"
-    },
-    {
       "name": "黄仁勋｜英伟达CEO",
-      "title": "卷入黄仁勋风波、资本退潮",
-      "body": "卷入黄仁勋风波、资本退潮，英伟达还能当“AI界央行”吗。",
-      "source": "cnBeta.COM",
-      "published_at": "2026-12-17T16:49:00+08:00"
+      "title": "黄仁勋向欧洲推销 AI，英伟达受关注",
+      "body": "黄仁勋向欧洲推销 AI，英伟达受关注。",
+      "source": "CryptoRank",
+      "published_at": "2026-12-18T15:13:57+08:00"
+    },
+    {
+      "name": "Sam Altman｜OpenAI CEO",
+      "title": "自2023年以来",
+      "body": "自2023年以来，OpenAI的萨姆·阿尔特曼一直在敦促华盛顿制定人工智能法规。",
+      "source": "qz.com",
+      "published_at": "2026-12-19T01:34:51+08:00"
+    },
+    {
+      "name": "马斯克｜xAI创始人",
+      "title": "清华教授现场点评马斯克",
+      "body": "清华教授现场点评马斯克：靠洪荒之力维持AI 股泡沫|Anthropic|马斯克|AI 股_新浪新闻。",
+      "source": "手机新浪网",
+      "published_at": "2026-12-18T21:06:00+08:00"
     }
   ]
 }
