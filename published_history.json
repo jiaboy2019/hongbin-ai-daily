@@ -1,5 +1,5 @@
 {
-  "last_issue": 36,
+  "last_issue": 37,
   "items": [
     {
       "key": "2d093e89461704ab14bd",
@@ -2140,6 +2140,41 @@
       "key": "18c752683ab891611a83",
       "title": "清华教授现场点评马斯克：靠洪荒之力维持AI 股泡沫|Anthropic|马斯克|AI 股_新浪新闻",
       "date": "2026-12-19"
+    },
+    {
+      "key": "ab9a53bf00653f65821c",
+      "title": "Second Google engineer resigns publicly amid AI concerns",
+      "date": "2026-12-20"
+    },
+    {
+      "key": "9e098240e225b3769345",
+      "title": "Anthropic analysts take many paths to non-enlightenment",
+      "date": "2026-12-20"
+    },
+    {
+      "key": "97fc5912338219c6a524",
+      "title": "‘The truth is too ominous for our brains’: Simon Rich on his OpenAI movie Artificial",
+      "date": "2026-12-20"
+    },
+    {
+      "key": "97289246755d46cf8319",
+      "title": "Meta开源多模态AI模型Muse Glimmer 1.5，32GB内存本地跑百万Token",
+      "date": "2026-12-20"
+    },
+    {
+      "key": "914710fae6d5febb5a98",
+      "title": "黄仁勋称中国 AI 模型足够优秀，看好开源提升效率",
+      "date": "2026-12-20"
+    },
+    {
+      "key": "356154ce47e135c7348c",
+      "title": "11 个程序员撑起微软 AI 王牌？前顾问拆台微软 CEO 纳德拉，他们只是做了面子工程",
+      "date": "2026-12-20"
+    },
+    {
+      "key": "50e7f7716d6d623587ef",
+      "title": "谷歌AI权力重构：谢尔盖·布林重掌算力分配权，Jeff Dean离职内幕与Gemini战略转向",
+      "date": "2026-12-20"
     }
   ]
 }
