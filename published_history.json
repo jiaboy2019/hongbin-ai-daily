@@ -1,5 +1,5 @@
 {
-  "last_issue": 37,
+  "last_issue": 38,
   "items": [
     {
       "key": "2d093e89461704ab14bd",
@@ -2175,6 +2175,41 @@
       "key": "50e7f7716d6d623587ef",
       "title": "谷歌AI权力重构：谢尔盖·布林重掌算力分配权，Jeff Dean离职内幕与Gemini战略转向",
       "date": "2026-12-20"
+    },
+    {
+      "key": "e9da78922041e0f5a7ba",
+      "title": "Microsoft’s Nadella Urges Cheap AI Access for Cyber Defenders",
+      "date": "2026-12-21"
+    },
+    {
+      "key": "426200ad5e50c816a4b9",
+      "title": "OpenAI faces harsher demands from lenders as doubts about its future grow",
+      "date": "2026-12-21"
+    },
+    {
+      "key": "2376389a720d6799483f",
+      "title": "苹果：正研发新一代AI智能体",
+      "date": "2026-12-21"
+    },
+    {
+      "key": "30c8b785cb2f0e74b7e4",
+      "title": "阿里巴巴AI基础设施拆解：算力、模型与开源生态",
+      "date": "2026-12-21"
+    },
+    {
+      "key": "80409e598d775b1c4db7",
+      "title": "马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速",
+      "date": "2026-12-21"
+    },
+    {
+      "key": "a2c523b9615c7c8edfd3",
+      "title": "黄仁勋高调现身英伟达大会呼吁加速AI！总法律顾问受查，卢特尼克将公开作证-市场参考",
+      "date": "2026-12-21"
+    },
+    {
+      "key": "32358659371f2e4ece07",
+      "title": "DeepSeek为什么缓存保留72小时？梁文锋：打工人也要过周末- AI 人工智能",
+      "date": "2026-12-21"
     }
   ]
 }

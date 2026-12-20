@@ -1,52 +1,52 @@
 {
-  "issue": "037",
-  "date": "2026-12-20",
+  "issue": "038",
+  "date": "2026-12-21",
   "headline": {
-    "title": "第二位谷歌工程师因人工智能问题公开辞职",
-    "body": "第二位谷歌工程师因人工智能问题公开辞职。",
-    "source": "AP News"
+    "title": "微软纳德拉敦促网络防御者使用廉价的人工智能",
+    "body": "微软纳德拉敦促网络防御者使用廉价的人工智能。",
+    "source": "Bloomberg"
   },
   "updates": [
     {
       "tag": "AI动态",
-      "title": "人择分析师采取多种途径通往非启蒙之路",
-      "body": "人择分析师采取多种途径通往非启蒙之路。",
+      "title": "由于对其未来发展存疑",
+      "body": "由于对其未来发展存疑，OpenAI 面临贷款机构更严厉的要求。",
       "source": "Financial Times"
     },
     {
       "tag": "产品应用",
-      "title": "事实对我们的大脑来说太不祥了",
-      "body": "事实对我们的大脑来说太不祥了。",
-      "source": "Financial Times"
+      "title": "苹果：正研发新一代AI智能体",
+      "body": "苹果：正研发新一代AI智能体。",
+      "source": "21财经"
     },
     {
       "tag": "前沿科技",
-      "title": "32GB内存本地跑百万Token",
-      "body": "Meta开源多模态AI模型Muse Glimmer 1.5，32GB内存本地跑百万Token。",
-      "source": "TradingView"
+      "title": "算力、模型与开源生态",
+      "body": "阿里巴巴AI基础设施拆解：算力、模型与开源生态。",
+      "source": "CSDN"
     }
   ],
   "leaders": [
     {
+      "name": "李飞飞｜AI科学家",
+      "title": "马斯克李飞飞齐刷屏",
+      "body": "马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速。",
+      "source": "量子位",
+      "published_at": "2026-12-20T20:47:42+08:00"
+    },
+    {
       "name": "黄仁勋｜英伟达CEO",
-      "title": "黄仁勋称中国 AI 模型足够优秀",
-      "body": "黄仁勋称中国 AI 模型足够优秀，看好开源提升效率。",
-      "source": "CryptoRank",
-      "published_at": "2026-12-19T07:39:57+08:00"
+      "title": "黄仁勋高调现身英伟达大会呼吁加速AI",
+      "body": "黄仁勋高调现身英伟达大会呼吁加速AI！总法律顾问受查，卢特尼克将公开作证-市场参考。",
+      "source": "金十数据",
+      "published_at": "2026-12-20T19:18:58+08:00"
     },
     {
-      "name": "纳德拉｜微软CEO",
-      "title": "11 个程序员撑起微软 AI 王牌",
-      "body": "11 个程序员撑起微软 AI 王牌？前顾问拆台微软 CEO 纳德拉，他们只是做了面子工程。",
-      "source": "17173",
-      "published_at": "2026-12-19T11:32:05+08:00"
-    },
-    {
-      "name": "Jeff Dean｜Google首席科学家",
-      "title": "谷歌AI权力重构",
-      "body": "谷歌AI权力重构：谢尔盖·布林重掌算力分配权，Jeff Dean离职内幕与Gemini战略转向。",
-      "source": "https://zgeo.net/",
-      "published_at": "2026-12-18T12:23:19+08:00"
+      "name": "梁文锋｜DeepSeek创始人",
+      "title": "DeepSeek为什么缓存保留72小时",
+      "body": "DeepSeek为什么缓存保留72小时？梁文锋：打工人也要过周末- AI 人工智能。",
+      "source": "cnBeta.COM",
+      "published_at": "2026-12-20T18:27:00+08:00"
     }
   ]
 }
