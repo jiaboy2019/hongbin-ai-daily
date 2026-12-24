@@ -1,52 +1,52 @@
 {
-  "issue": "040",
-  "date": "2026-12-23",
+  "issue": "041",
+  "date": "2026-12-24",
   "headline": {
-    "title": "Anthropic推迟新模型预训练六周",
-    "body": "Anthropic推迟新模型预训练六周，但前沿研究持续推进引发安全承诺质疑。",
-    "source": "虎嗅网"
+    "title": "OpenAI与 Anthropic同日密集发布新模型",
+    "body": "就在AI安全争议风口？OpenAI与 Anthropic同日密集发布新模型。",
+    "source": "财联社"
   },
   "updates": [
     {
       "tag": "AI动态",
-      "title": "崖州湾国家实验室发布创新实践",
-      "body": "崖州湾国家实验室发布“繁|未来农业智能枢纽”创新实践。",
-      "source": "Huawei"
+      "title": "机器人换了“小脑”也能用旧数据",
+      "body": "机器人换了“小脑”也能用旧数据，源策未来发布控制器求逆框架ConVerse。",
+      "source": "智东西"
     },
     {
       "tag": "产品应用",
-      "title": "OpenAI推出GPT-Ada",
-      "body": "OpenAI推出GPT-Ada：“手搓”芯片、控制机器人、辅助科学发现，但普通用户暂时用不上。",
-      "source": "ThePaper.cn"
+      "title": "Anthropic新模型遭数学家集体投诉",
+      "body": "Anthropic新模型遭数学家集体投诉：在数学等领域设置拦截机制。",
+      "source": "超能网"
     },
     {
       "tag": "前沿科技",
-      "title": "OpenAI推出GPT-Ada",
-      "body": "OpenAI推出GPT-Ada！AI开始自己设计芯片？科创100ETF汇添富(589980)。",
-      "source": "Jiemian.com"
+      "title": "华为云以AI创新驱动齐鲁智造高质量发展",
+      "body": "华为云以AI创新驱动齐鲁智造高质量发展。",
+      "source": "中国科技网"
     }
   ],
   "leaders": [
     {
       "name": "黄仁勋｜英伟达CEO",
-      "title": "黄仁勋复职后首次受访",
-      "body": "黄仁勋复职后首次受访：遵守芯片出口管制只是第一步将强化全供应链监管- nVIDIA。",
-      "source": "cnBeta.COM",
-      "published_at": "2026-12-22T17:32:00+08:00"
+      "title": "其一手扶植的“开源 AI 军团”遭遇监管逆风",
+      "body": "纽约时报：英伟达黄仁勋被迫低调，其一手扶植的“开源 AI 军团”遭遇监管逆风。",
+      "source": "IT之家",
+      "published_at": "2026-12-22T11:03:09+08:00"
     },
     {
-      "name": "马斯克｜xAI创始人",
-      "title": "Anthropic限制AI研究惹众怒",
-      "body": "Anthropic限制AI研究惹众怒：杨立昆、马斯克集体发声，开源社区出手反制。",
-      "source": "国际金融报",
-      "published_at": "2026-12-21T15:47:00+08:00"
+      "name": "王兴兴｜宇树科技创始人",
+      "title": "GPT能碾压专用具身大模型",
+      "body": "GPT能碾压专用具身大模型？宇树王兴兴和银河通用王鹤这么看。",
+      "source": "36Kr",
+      "published_at": "2026-12-23T00:55:00+08:00"
     },
     {
-      "name": "纳德拉｜微软CEO",
-      "title": "微软 CEO 纳德拉新文",
-      "body": "微软 CEO 纳德拉新文：从纵火犯手里买灭火器？AI 时代网络安全的新物理规律。",
-      "source": "深潮TechFlow",
-      "published_at": "2026-12-21T09:19:22+08:00"
+      "name": "奥尔特曼｜OpenAI CEO",
+      "title": "15岁阳光男孩因AI轻生",
+      "body": "15岁阳光男孩因AI轻生！父亲怒告OpenAI和奥尔特曼。",
+      "source": "驱动之家",
+      "published_at": "2026-12-23T15:28:00+08:00"
     }
   ]
 }
