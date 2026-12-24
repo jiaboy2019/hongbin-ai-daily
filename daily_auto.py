@@ -42,7 +42,21 @@ def advertising_term(*fields):
     text = ' '.join(str(field) for field in fields).lower()
     return next((term for term in EDITORIAL_BLOCKLIST if term in text), None)
 
+def excluded_policy(row):
+    """Apply the same topic exclusion to raw stories and edited cards."""
+    text = ' '.join(str(row.get(k) or '') for k in ('name','title','description','body','tag'))
+    text = re.sub(r'\s+', ' ', html.unescape(text)).casefold()
+    target = re.search(r'中国|中方|大陆|向中国|北京|中美|美中|对华|输华|售华|向华|在华|对中|援华|涉华|华为|中芯国际|\b(china|chinese|beijing|sino[- ]us|huawei|smic)\b', text)
+    actor = re.search(r'美国|美方|美中|中美|美对华|美将|美拟|美限制|美禁|美芯片|美出口|美商务部|美政府|美议员|美众院|美参院|美国会|白宫|华盛顿|特朗普|川普|拜登|\b(u\.?s\.?a?|american|washington|white house|trump|biden|congress|bis)\b', text)
+    measure = re.search(r'政策|法案|立法|禁令|封锁|管制|制裁|管控|禁运|限制|放宽|松绑|许可|断供|禁售|禁止|关税|审查|清单|限售|限供|出口|特批|解禁|豁免|遏制|禁用|\b(polic(?:y|ies)|bill|legislation|act|ban\w*|block\w*|embargo\w*|sanction\w*|restrict\w*|curb\w*|tariff\w*|export\w*|licen[cs]\w*|entity list|controls?|blacklist\w*|crackdown|waiver\w*)\b', text)
+    # Some chip-control headlines omit the issuing country or the destination.
+    controls = re.search(r'出口.{0,8}(管制|限制|禁令|许可|法案)|实体清单|禁售令|\b(export (controls?|curbs?|bans?|restrictions?|licen[cs]\w*)|entity list)\b', text)
+    return bool((target and actor and measure) or (target and controls)
+                or (actor and controls and re.search(r'英伟达|\b(nvidia|h20|h200)\b', text))
+                or re.search(r'对华(政策|制裁|禁令|出口管制)|美方对华|美国对华|美对华|对华.{0,12}(芯片|算力).{0,10}(限制|禁售|放行|解禁|获批|许可|管制)', text))
+
 def editorial_eligible(row):
+    if excluded_policy(row): return False
     title = row.get('title','').lower()
     source = row.get('source','').lower()
     if not source.strip() or source == '—' or advertising_term(title, row.get('description', ''), source):
@@ -979,6 +993,8 @@ def validate_final_editorial(payload):
     cards += [(f'updates[{i}]', card) for i,card in enumerate(payload['updates'])]
     cards += [(f'leaders[{i}]', card) for i,card in enumerate(payload['leaders'])]
     for label, card in cards:
+        if excluded_policy(card):
+            problems.append({'slot':label, 'reason':'excluded_policy_topic'})
         bad = advertising_term(*(card.get(k, '') for k in ('name','title','body','source')))
         if bad: problems.append({'slot':label, 'reason':'blocked_advertising_term', 'term':bad})
         if not card.get('source') or card.get('source') == '—':
