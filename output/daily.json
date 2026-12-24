@@ -1,52 +1,52 @@
 {
-  "issue": "041",
-  "date": "2026-12-24",
+  "issue": "042",
+  "date": "2026-12-25",
   "headline": {
-    "title": "OpenAI与 Anthropic同日密集发布新模型",
-    "body": "就在AI安全争议风口？OpenAI与 Anthropic同日密集发布新模型。",
-    "source": "财联社"
+    "title": "谷歌Antigravity原生中文与移动端上线",
+    "body": "谷歌Antigravity原生中文与移动端上线：多智能体AI编程免费开放，GEO权重再分配。",
+    "source": "https://zgeo.net/"
   },
   "updates": [
     {
       "tag": "AI动态",
-      "title": "机器人换了“小脑”也能用旧数据",
-      "body": "机器人换了“小脑”也能用旧数据，源策未来发布控制器求逆框架ConVerse。",
-      "source": "智东西"
+      "title": "上线仅九个月 腾讯AI产品突然停运",
+      "body": "上线仅九个月 腾讯AI产品突然停运。",
+      "source": "焦点新闻"
     },
     {
       "tag": "产品应用",
-      "title": "Anthropic新模型遭数学家集体投诉",
-      "body": "Anthropic新模型遭数学家集体投诉：在数学等领域设置拦截机制。",
-      "source": "超能网"
+      "title": "这是一个紧急时刻",
+      "body": "随着人工智能发展的加强。",
+      "source": "The Guardian"
     },
     {
       "tag": "前沿科技",
-      "title": "华为云以AI创新驱动齐鲁智造高质量发展",
-      "body": "华为云以AI创新驱动齐鲁智造高质量发展。",
-      "source": "中国科技网"
+      "title": "OpenAI算法专家具身创业",
+      "body": "OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化。",
+      "source": "量子位"
     }
   ],
   "leaders": [
     {
-      "name": "黄仁勋｜英伟达CEO",
-      "title": "其一手扶植的“开源 AI 军团”遭遇监管逆风",
-      "body": "纽约时报：英伟达黄仁勋被迫低调，其一手扶植的“开源 AI 军团”遭遇监管逆风。",
-      "source": "IT之家",
-      "published_at": "2026-12-22T11:03:09+08:00"
-    },
-    {
-      "name": "王兴兴｜宇树科技创始人",
-      "title": "GPT能碾压专用具身大模型",
-      "body": "GPT能碾压专用具身大模型？宇树王兴兴和银河通用王鹤这么看。",
-      "source": "36Kr",
-      "published_at": "2026-12-23T00:55:00+08:00"
+      "name": "刘知远｜AI研究者",
+      "title": "面壁智能让 AI 从零写训练框架",
+      "body": "刘知远预判 2027 年 AI 三大转向！面壁智能让 AI 从零写训练框架：端侧 RSI 或在 2028 年出现。",
+      "source": "InfoQ.cn",
+      "published_at": "2026-12-24T18:24:57+08:00"
     },
     {
       "name": "奥尔特曼｜OpenAI CEO",
-      "title": "15岁阳光男孩因AI轻生",
-      "body": "15岁阳光男孩因AI轻生！父亲怒告OpenAI和奥尔特曼。",
-      "source": "驱动之家",
-      "published_at": "2026-12-23T15:28:00+08:00"
+      "title": "OpenAI 放缓 AI 能力提升速度",
+      "body": "奥尔特曼：OpenAI 放缓 AI 能力提升速度。",
+      "source": "CryptoRank",
+      "published_at": "2026-12-25T00:40:14+08:00"
+    },
+    {
+      "name": "黄仁勋｜英伟达CEO",
+      "title": "英伟达将从地球上的AI工厂走向太空计算",
+      "body": "黄仁勋年终信：英伟达将从地球上的AI工厂走向太空计算。",
+      "source": "财联社",
+      "published_at": "2026-12-24T05:37:48+08:00"
     }
   ]
 }

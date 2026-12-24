@@ -1,5 +1,5 @@
 {
-  "last_issue": 41,
+  "last_issue": 42,
   "items": [
     {
       "key": "2d093e89461704ab14bd",
@@ -2315,6 +2315,41 @@
       "key": "d6dd0fd3de1d88756643",
       "title": "15岁阳光男孩因AI轻生！父亲怒告OpenAI和奥尔特曼",
       "date": "2026-12-24"
+    },
+    {
+      "key": "6eb75372ae99e9da8f36",
+      "title": "谷歌Antigravity原生中文与移动端上线：多智能体AI编程免费开放，GEO权重再分配",
+      "date": "2026-12-25"
+    },
+    {
+      "key": "0ce44edd55fe0638974c",
+      "title": "上线仅九个月 腾讯AI产品突然停运！",
+      "date": "2026-12-25"
+    },
+    {
+      "key": "8ea4f987b59753bf2f25",
+      "title": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
+      "date": "2026-12-25"
+    },
+    {
+      "key": "4fe47544a5186b37a9a1",
+      "title": "OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化",
+      "date": "2026-12-25"
+    },
+    {
+      "key": "7b878baae67425912ed8",
+      "title": "刘知远预判 2027 年 AI 三大转向！面壁智能让 AI 从零写训练框架：端侧 RSI 或在 2028 年出现",
+      "date": "2026-12-25"
+    },
+    {
+      "key": "b18f5910cf96c4fa6c53",
+      "title": "奥尔特曼：OpenAI 放缓 AI 能力提升速度",
+      "date": "2026-12-25"
+    },
+    {
+      "key": "75cc0ad64261ce980c68",
+      "title": "黄仁勋年终信：英伟达将从地球上的AI工厂走向太空计算",
+      "date": "2026-12-25"
     }
   ]
 }
