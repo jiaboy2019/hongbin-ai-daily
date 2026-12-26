@@ -1,52 +1,52 @@
 {
-  "issue": "043",
-  "date": "2026-12-26",
+  "issue": "044",
+  "date": "2026-12-27",
   "headline": {
-    "title": "OpenAI数学新突破助力通向更强人工智能",
-    "body": "OpenAI数学新突破助力通向更强人工智能。",
-    "source": "新华网"
+    "title": "OpenAI推出Skydive加速智能体落地",
+    "body": "券商晨会精华：OpenAI推出Skydive加速智能体落地，国内AI商业化与国产算力训练双双突破。",
+    "source": "财联社"
   },
   "updates": [
     {
       "tag": "AI动态",
-      "title": "中国AI公司首次官宣",
-      "body": "中国AI公司首次官宣：“拒绝向Anthropic授权”。",
-      "source": "21财经"
+      "title": "英伟达开源新AI智能体",
+      "body": "英伟达开源新AI智能体。",
+      "source": "富途牛牛"
     },
     {
       "tag": "产品应用",
-      "title": "Meta开源AI模型ImageBind",
-      "body": "巴比特| 元宇宙每日必读：Meta开源AI模型ImageBind。",
-      "source": "PANews"
+      "title": "并且免费供所有人使用",
+      "body": "即使您没有使用付费 Gemini 套餐，也可以提升您的 AI 交互水平。",
+      "source": "WIRED"
     },
     {
       "tag": "前沿科技",
-      "title": "面向开放世界实时机器人操作的27B开源智能体",
-      "body": "智源TALK｜Code as Action。",
-      "source": "智源社区"
+      "title": "Nvidia开源新AI智能体",
+      "body": "Nvidia开源新AI智能体，可将代码转化为可编辑的3D场景。",
+      "source": "TradingView"
     }
   ],
   "leaders": [
     {
-      "name": "奥尔特曼｜OpenAI CEO",
-      "title": "OpenAI 奥尔特曼",
-      "body": "OpenAI 奥尔特曼：AI已在重要方面超越人类。",
-      "source": "新浪财经",
-      "published_at": "2026-12-24T08:53:20+08:00"
+      "name": "梁文锋｜DeepSeek创始人",
+      "title": "梁文锋闭门交流实录引发讨论",
+      "body": "梁文锋闭门交流实录引发讨论：DeepSeek的克制与字节AI组织调整的追赶难题。",
+      "source": "虎嗅网",
+      "published_at": "2026-12-25T17:37:12+08:00"
+    },
+    {
+      "name": "扎克伯格｜Meta CEO",
+      "title": "扎克伯格不想只卖广告了",
+      "body": "扎克伯格不想只卖广告了：Meta准备把AI Agent卖给全世界的企业-yeeyi。",
+      "source": "yeeyi",
+      "published_at": "2026-12-26T07:59:56+08:00"
     },
     {
       "name": "黄仁勋｜英伟达CEO",
-      "title": "黄仁勋：英伟达将转型为前沿AI模型公司",
-      "body": "黄仁勋：英伟达将转型为前沿AI模型公司。",
-      "source": "TradingView",
-      "published_at": "2026-12-25T09:40:17+08:00"
-    },
-    {
-      "name": "马斯克｜xAI创始人",
-      "title": "Grok 4.8采用1.8T循环模型",
-      "body": "马斯克：Grok 4.8采用1.8T循环模型，圣诞节后将发布测试版。",
-      "source": "TradingView",
-      "published_at": "2026-12-25T09:04:13+08:00"
+      "title": "英伟达将成为一家前沿 AI 模型公司",
+      "body": "黄仁勋放话：英伟达将成为一家前沿 AI 模型公司。",
+      "source": "IT之家",
+      "published_at": "2026-12-25T14:39:57+08:00"
     }
   ]
 }

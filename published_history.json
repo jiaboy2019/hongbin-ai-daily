@@ -1,5 +1,5 @@
 {
-  "last_issue": 43,
+  "last_issue": 44,
   "items": [
     {
       "key": "2d093e89461704ab14bd",
@@ -2385,6 +2385,41 @@
       "key": "54f0b3c856c3275c85e8",
       "title": "马斯克：Grok 4.8采用1.8T循环模型，圣诞节后将发布测试版",
       "date": "2026-12-26"
+    },
+    {
+      "key": "831437eea8dd006fb759",
+      "title": "券商晨会精华：OpenAI推出Skydive加速智能体落地，国内AI商业化与国产算力训练双双突破",
+      "date": "2026-12-27"
+    },
+    {
+      "key": "a9149d578d4c55109a40",
+      "title": "英伟达开源新AI智能体",
+      "date": "2026-12-27"
+    },
+    {
+      "key": "0a46483354d87ebea676",
+      "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+      "date": "2026-12-27"
+    },
+    {
+      "key": "72661cf1398abb51ea57",
+      "title": "Nvidia开源新AI智能体，可将代码转化为可编辑的3D场景",
+      "date": "2026-12-27"
+    },
+    {
+      "key": "0db1a04f28802383264d",
+      "title": "梁文锋闭门交流实录引发讨论：DeepSeek的克制与字节AI组织调整的追赶难题",
+      "date": "2026-12-27"
+    },
+    {
+      "key": "a5065afc1dd8d60e2fab",
+      "title": "扎克伯格不想只卖广告了：Meta准备把AI Agent卖给全世界的企业-yeeyi",
+      "date": "2026-12-27"
+    },
+    {
+      "key": "3a39eb100d8c3e5b2277",
+      "title": "黄仁勋放话：英伟达将成为一家前沿 AI 模型公司",
+      "date": "2026-12-27"
     }
   ]
 }
