@@ -6,6 +6,44 @@ function field(path,label,rows=0){const wrap=document.createElement('div');const
 function section(n,name,en,y){line(28,y-10,913,y-10,'#252525',2);const badgeRed='#b90b10',nameX=102,pad=12;rect(28,y,65,43,badgeRed,6);txt(n,37,y+4,30,'white',800);ctx.font=`700 29px "Microsoft YaHei","Noto Sans CJK SC",sans-serif`;const width=Math.ceil(ctx.measureText(name).width+2*pad);rect(nameX,y,width,43,badgeRed,7);txt(name,nameX+pad,y+3,29,'white',700);ctx.textAlign='right';txt(en+' ❯❯',910,y+12,15,'#333',700);ctx.textAlign='left';line(28,y+48,913,y+48,'#777',1)}
 function card(y,obj,i){rect(28,y,885,170,'#fbfaf6',14);ctx.strokeStyle='#d5d2cc';ctx.lineWidth=1;ctx.strokeRect(29,y+1,883,168);rect(28,y,8,170,'#c51018',6);const tags=['#f3dfbc','#dce9b7','#e3ddff'];rect(74,y+10,143,28,tags[i],14);txt(['▣','⌘','◇'][i]+'  '+(obj.tag||''),85,y+13,17,'#222',700,132);const a=wrap(obj.title,75,y+44,606,27,32,1,'#111',800);const b=wrap(obj.body,75,y+82,603,19,25,3,'#222',500);rect(75,y+148,6,14,'#c20c12');txt('来源：'+obj.source,88,y+145,16,'#333',500,565);pic('u'+i,711,y+24,187,122,'配图 '+(i+1));return a||b}
 function leader(y,obj,i){rect(28,y,885,126,'#fbfaf6',13);ctx.strokeStyle='#d0cdc7';ctx.lineWidth=1;ctx.strokeRect(29,y+1,883,124);pic('l'+i,43,y+10,160,106,'人物照片');txt(obj.name,240,y+7,19,'#c30f17',800,615);const a=wrap(obj.title,240,y+33,630,23,27,1,'#111',800);const b=wrap(obj.body,240,y+62,624,18,22,2,'#222',500);rect(240,y+107,6,12,'#c30f17');txt('来源：'+obj.source,253,y+104,16,'#333',500,590);txt('❞',863,y+6,26,'#efa394',800);return a||b}
+const hongbinQuotes = [
+  "AI时代，真正应该降低的，是人类的思想懒惰率，而非人工智能的使用率。",
+  "起初惊叹AI能做多少事，后来惊讶自己能做这么多事。",
+  "AI让个人的能力增强，却也可能让个人的劳动贬值。",
+  "当获取答案越来越容易，独立思考就越来越珍贵。",
+  "AI能帮你走得更快，往哪里走，依然得自己拿主意。",
+  "与其担心被AI取代，不如想想，自己能用它做点什么。",
+  "五十岁以后学AI，也能给自己一个崭新的起点。",
+  "AI替你省下的一小时，你最想留给谁？",
+  "请AI写一封家书，最动人的那件小事，得由你来讲。",
+  "AI给出十个方案，选哪个，最能看出你的经验。",
+  "AI能润色一段往事，村口那棵树叫什么，还得问妈妈。",
+  "学会一个AI技巧，今天就拿它解决一件小麻烦。",
+  "AI把初稿写得越快，我们越有时间把事实查清楚。",
+  "有些问题，跟AI聊到第三遍，才发现第一遍问偏了。",
+  "AI会写一百句广告，顾客的一句真话也值得听。",
+  "请AI帮忙之前，先说清楚自己想帮谁。",
+  "一张好商品图，既让人想买，也让人收到货时安心。",
+  "AI能把话说漂亮，真诚得从自己的经历里找。",
+  "教父母用AI，先从他们今天想办的事说起。",
+  "有了AI，多年的老经验，也能变成新手看得懂的步骤。",
+  "让AI挑一挑自己观点里的毛病，有时比听它夸你更有用。",
+  "AI能列出一桌年夜饭，家人的口味还得你记着。",
+  "读完AI的摘要，别忘了回书里找那句打动你的话。",
+  "AI帮你整理一生的照片，哪张舍不得删，只有你知道。",
+  "学AI最踏实的进步，是昨天还发愁的事，今天自己能办了。",
+  "把做事的过程讲给AI听，你也会重新认识自己的本事。",
+  "AI可以代写发言稿，开口时，记得换回自己的话。",
+  "让AI算完一张表，别忘了用多年的经验再看一眼。",
+  "AI给的答案越合心意，越值得追问一句，依据在哪儿？",
+  "今天用AI帮人省了什么麻烦？这就是个好选题。",
+  "AI能帮你列出一百个计划，第一步还得自己迈出去。"
+];
+function hongbinQuote(date) {
+  const day = (Date.parse(date) - Date.UTC(2026,11,27)) / 86400000;
+  const n = hongbinQuotes.length;
+  return hongbinQuotes[Number.isInteger(day) ? ((day % n) + n) % n : 0];
+}
 function render(){const errors=[];rect(0,0,W,H,'#fbfaf6');line(28,18,913,18,'#333',3);txt('HONG BIN DAILY · 第'+data.issue+'期',32,29,24,'#111',800);let date=new Date((data.date||'2026-11-15')+'T12:00:00');let weekday='日一二三四五六'[date.getDay()];ctx.textAlign='right';txt((data.date||'').replace(/^(\d{4})-(\d{2})-(\d{2})$/,'$1年$2月$3日')+' · 星期'+weekday,908,30,22,'#111',700);ctx.textAlign='left';line(28,66,913,66,'#777',1);
 // Masthead uses measured text widths to avoid gaps between 洪滨每日 / AI / 精选.
 let x=35;const f='900 70px "Microsoft YaHei","Noto Sans CJK SC",sans-serif';ctx.font=f;
@@ -20,6 +58,8 @@ if(wrap(data.headline.body,66,382,545,22,30,3,'#222',500))errors.push('头条摘
 rect(70,477,7,17,'#c10b11');txt('来源：'+data.headline.source,88,475,18,'#333',600,500);pic('headline',630,307,268,178,'头条配图占位','#c7d1e9');
 section('02','应用及最新发展','APPLICATIONS & UPDATES',531);data.updates.forEach((v,i)=>{if(card(595+i*179,v,i))errors.push('应用新闻'+(i+1)+'文字超出固定空间')});
 section('03','科技人物动态','TECH LEADERS',1150);data.leaders.forEach((v,i)=>{if(leader(1214+i*132,v,i))errors.push('人物动态'+(i+1)+'文字超出固定空间')});
-line(28,1625,913,1625,'#333',2);txt('主要来源：'+[data.headline.source,...data.updates.map(x=>x.source),...data.leaders.map(x=>x.source)].filter((x,i,a)=>x&&a.indexOf(x)===i).join(' | '),32,1634,17,'#333',600,875);
+line(28,1625,913,1625,'#333',2);txt('洪滨·AI一语',30,1632,23,'#b90b10',800,139);
+line(179,1633,179,1657,'#d7b7a5',2);
+txt(hongbinQuote(data.date),195,1633,22,'#222',600,716);
 document.querySelector('#errors').textContent=errors.length?'⚠ 内容溢出，请缩短：'+errors.join('；'):'';return errors.length===0}
 document.querySelector('#png').onclick=()=>{if(!render()){alert('部分内容超出固定区域，请先缩短文案后导出。');return}C.toBlob(blob=>{if(!blob)return;const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='洪滨每日AI精选_'+data.date+'.png';a.click();setTimeout(()=>URL.revokeObjectURL(url),3000)},'image/png')};document.querySelector('#json').onclick=()=>{let blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='洪滨每日AI精选_'+data.date+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),3000)};document.querySelector('#importBtn').onclick=()=>document.querySelector('#importFile').click();document.querySelector('#importFile').onchange=async e=>{try{let x=JSON.parse(await e.target.files[0].text());if(!x.headline||!Array.isArray(x.updates)||x.updates.length!==3||!Array.isArray(x.leaders)||x.leaders.length!==3)throw Error('必须包含1条头条、3条应用新闻和3条人物动态');data=x;localStorage.setItem('hongbin_v12',JSON.stringify(data));location.reload()}catch(err){alert('导入失败：'+err.message)}};build();render();</script></body></html>
