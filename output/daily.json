@@ -1,52 +1,52 @@
 {
-  "issue": "044",
-  "date": "2026-12-27",
+  "issue": "045",
+  "date": "2026-12-28",
   "headline": {
-    "title": "OpenAI推出Skydive加速智能体落地",
-    "body": "券商晨会精华：OpenAI推出Skydive加速智能体落地，国内AI商业化与国产算力训练双双突破。",
-    "source": "财联社"
+    "title": "机器人也要出道了！智元首发超拟人NORA：号称全球首个具身偶像",
+    "body": "机器人也要出道了！智元首发超拟人NORA：号称全球首个具身偶像。",
+    "source": "驱动之家"
   },
   "updates": [
     {
       "tag": "AI动态",
-      "title": "英伟达开源新AI智能体",
-      "body": "英伟达开源新AI智能体。",
-      "source": "富途牛牛"
+      "title": "超长上下文大模型的技术突破与工程实践",
+      "body": "DeepSeek V4.1 Flash：超长上下文大模型的技术突破与工程实践。",
+      "source": "Baidu AI Cloud"
     },
     {
       "tag": "产品应用",
-      "title": "并且免费供所有人使用",
-      "body": "即使您没有使用付费 Gemini 套餐，也可以提升您的 AI 交互水平。",
-      "source": "WIRED"
+      "title": "引发开源社区反击",
+      "body": "Anthropic工程师质疑开源实验室不重视AI安全，引发开源社区反击。",
+      "source": "虎嗅网"
     },
     {
       "tag": "前沿科技",
-      "title": "Nvidia开源新AI智能体",
-      "body": "Nvidia开源新AI智能体，可将代码转化为可编辑的3D场景。",
-      "source": "TradingView"
+      "title": "英伟达计划推出前沿人工智能模型",
+      "body": "英伟达计划推出前沿人工智能模型，并提供硬件租赁服务，接受数十年监控。",
+      "source": "news.lavx.hu"
     }
   ],
   "leaders": [
     {
-      "name": "梁文锋｜DeepSeek创始人",
-      "title": "梁文锋闭门交流实录引发讨论",
-      "body": "梁文锋闭门交流实录引发讨论：DeepSeek的克制与字节AI组织调整的追赶难题。",
-      "source": "虎嗅网",
-      "published_at": "2026-12-25T17:37:12+08:00"
-    },
-    {
-      "name": "扎克伯格｜Meta CEO",
-      "title": "扎克伯格不想只卖广告了",
-      "body": "扎克伯格不想只卖广告了：Meta准备把AI Agent卖给全世界的企业-yeeyi。",
-      "source": "yeeyi",
-      "published_at": "2026-12-26T07:59:56+08:00"
-    },
-    {
       "name": "黄仁勋｜英伟达CEO",
-      "title": "英伟达将成为一家前沿 AI 模型公司",
-      "body": "黄仁勋放话：英伟达将成为一家前沿 AI 模型公司。",
+      "title": "拆台 TPU、开源围剿与芯片只租不卖",
+      "body": "黄仁勋对 Anthropic 发起全面反击：拆台 TPU、开源围剿与芯片只租不卖。",
+      "source": "万维读者网",
+      "published_at": "2026-12-27T00:09:34+08:00"
+    },
+    {
+      "name": "马斯克｜xAI创始人",
+      "title": "22 万块英伟达 GB300 训练 20 天",
+      "body": "22 万块英伟达 GB300 训练 20 天：网友估算 Grok 单次训练成本约 2.44 亿美元，获马斯克认可。",
       "source": "IT之家",
-      "published_at": "2026-12-25T14:39:57+08:00"
+      "published_at": "2026-12-26T16:38:22+08:00"
+    },
+    {
+      "name": "Sam Altman｜OpenAI CEO",
+      "title": "人工智能已经超越了人类的能力",
+      "body": "OpenAI首席执行官萨姆·阿尔特曼表示，人工智能已经超越了人类的能力。",
+      "source": "Erithazhal News",
+      "published_at": "2026-12-26T09:40:00+08:00"
     }
   ]
 }

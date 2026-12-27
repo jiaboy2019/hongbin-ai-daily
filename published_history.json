@@ -1,5 +1,5 @@
 {
-  "last_issue": 44,
+  "last_issue": 45,
   "items": [
     {
       "key": "2d093e89461704ab14bd",
@@ -2420,6 +2420,41 @@
       "key": "3a39eb100d8c3e5b2277",
       "title": "黄仁勋放话：英伟达将成为一家前沿 AI 模型公司",
       "date": "2026-12-27"
+    },
+    {
+      "key": "750b794db51006c367ef",
+      "title": "机器人也要出道了！智元首发超拟人NORA：号称全球首个具身偶像",
+      "date": "2026-12-28"
+    },
+    {
+      "key": "4d6ce6244b6f883db575",
+      "title": "DeepSeek V4.1 Flash：超长上下文大模型的技术突破与工程实践",
+      "date": "2026-12-28"
+    },
+    {
+      "key": "b93ab34a134260908764",
+      "title": "Anthropic工程师质疑开源实验室不重视AI安全，引发开源社区反击",
+      "date": "2026-12-28"
+    },
+    {
+      "key": "bdc904c67dd6e8cd7f20",
+      "title": "英伟达计划推出前沿人工智能模型，并提供硬件租赁服务，接受数十年监控",
+      "date": "2026-12-28"
+    },
+    {
+      "key": "55c8a3f5c3145cebcc2d",
+      "title": "黄仁勋对 Anthropic 发起全面反击：拆台 TPU、开源围剿与芯片只租不卖",
+      "date": "2026-12-28"
+    },
+    {
+      "key": "0e7e76c680a0bc149a05",
+      "title": "22 万块英伟达 GB300 训练 20 天：网友估算 Grok 单次训练成本约 2.44 亿美元，获马斯克认可",
+      "date": "2026-12-28"
+    },
+    {
+      "key": "8037046078a7ece539a6",
+      "title": "OpenAI CEO Sam Altman says AI has surpassed human capabilities",
+      "date": "2026-12-28"
     }
   ]
 }
