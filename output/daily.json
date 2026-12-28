@@ -1,52 +1,52 @@
 {
-  "issue": "045",
-  "date": "2026-12-28",
+  "issue": "046",
+  "date": "2026-12-29",
   "headline": {
-    "title": "机器人也要出道了！智元首发超拟人NORA：号称全球首个具身偶像",
-    "body": "机器人也要出道了！智元首发超拟人NORA：号称全球首个具身偶像。",
-    "source": "驱动之家"
+    "title": "算力+医疗深度融合，百洋医集团药联合华为云发布垂直大模型创新平台",
+    "body": "算力+医疗深度融合，百洋医集团药联合华为云发布垂直大模型创新平台。",
+    "source": "新浪网"
   },
   "updates": [
     {
       "tag": "AI动态",
-      "title": "超长上下文大模型的技术突破与工程实践",
-      "body": "DeepSeek V4.1 Flash：超长上下文大模型的技术突破与工程实践。",
-      "source": "Baidu AI Cloud"
+      "title": "载入AI史册的2026年",
+      "body": "载入AI史册的2026年：Agent元年、Anthropic逆袭、黄仁勋风波与科技大突破。",
+      "source": "富途牛牛"
     },
     {
       "tag": "产品应用",
-      "title": "引发开源社区反击",
-      "body": "Anthropic工程师质疑开源实验室不重视AI安全，引发开源社区反击。",
-      "source": "虎嗅网"
+      "title": "OpenRouter周榜",
+      "body": "OpenRouter周榜：DeepSeek继续领跑腾讯混元新模型空降第三- AI 人工智能。",
+      "source": "cnBeta.COM"
     },
     {
       "tag": "前沿科技",
-      "title": "英伟达计划推出前沿人工智能模型",
-      "body": "英伟达计划推出前沿人工智能模型，并提供硬件租赁服务，接受数十年监控。",
-      "source": "news.lavx.hu"
+      "title": "DeepSeek研究员",
+      "body": "DeepSeek研究员：别“大睡”了，明年AI强到难以想象。",
+      "source": "智东西"
     }
   ],
   "leaders": [
     {
-      "name": "黄仁勋｜英伟达CEO",
-      "title": "拆台 TPU、开源围剿与芯片只租不卖",
-      "body": "黄仁勋对 Anthropic 发起全面反击：拆台 TPU、开源围剿与芯片只租不卖。",
-      "source": "万维读者网",
-      "published_at": "2026-12-27T00:09:34+08:00"
+      "name": "王兴兴｜宇树科技创始人",
+      "title": "宇树科技王兴兴称机器人量产速度非常快",
+      "body": "宇树科技王兴兴称机器人量产速度非常快。",
+      "source": "21财经",
+      "published_at": "2026-12-28T19:00:00+08:00"
     },
     {
-      "name": "马斯克｜xAI创始人",
-      "title": "22 万块英伟达 GB300 训练 20 天",
-      "body": "22 万块英伟达 GB300 训练 20 天：网友估算 Grok 单次训练成本约 2.44 亿美元，获马斯克认可。",
-      "source": "IT之家",
-      "published_at": "2026-12-26T16:38:22+08:00"
+      "name": "纳德拉｜微软CEO",
+      "title": "微软 CEO 反思 AI",
+      "body": "微软 CEO 反思 AI：别只盯着算力，它真能让普通人生活更好吗|纳德拉|微软|AI|普通人_新浪新闻。",
+      "source": "新浪网",
+      "published_at": "2026-12-28T15:25:00+08:00"
     },
     {
-      "name": "Sam Altman｜OpenAI CEO",
-      "title": "人工智能已经超越了人类的能力",
-      "body": "OpenAI首席执行官萨姆·阿尔特曼表示，人工智能已经超越了人类的能力。",
-      "source": "Erithazhal News",
-      "published_at": "2026-12-26T09:40:00+08:00"
+      "name": "扎克伯格｜Meta CEO",
+      "title": "扎克伯格叫停Meta AI换血计划",
+      "body": "扎克伯格叫停Meta AI换血计划：曾拟削减60%团队，取消11月第二轮裁员。",
+      "source": "凤凰网",
+      "published_at": "2026-12-27T08:19:44+08:00"
     }
   ]
 }
