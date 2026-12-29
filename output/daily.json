@@ -1,52 +1,52 @@
 {
-  "issue": "046",
-  "date": "2026-12-29",
+  "issue": "047",
+  "date": "2026-12-30",
   "headline": {
-    "title": "算力+医疗深度融合，百洋医集团药联合华为云发布垂直大模型创新平台",
-    "body": "算力+医疗深度融合，百洋医集团药联合华为云发布垂直大模型创新平台。",
-    "source": "新浪网"
+    "title": "Nvidia 自 2023 年以来最大的初创企业押注",
+    "body": "Nvidia 自 2023 年以来最大的初创企业押注，从人工智能实验室到机器人。",
+    "source": "TechCrunch"
   },
   "updates": [
     {
       "tag": "AI动态",
-      "title": "载入AI史册的2026年",
-      "body": "载入AI史册的2026年：Agent元年、Anthropic逆袭、黄仁勋风波与科技大突破。",
-      "source": "富途牛牛"
+      "title": "FBI 调查谷歌最先进的人工智能模型被盗事件",
+      "body": "FBI 调查谷歌最先进的人工智能模型被盗事件。",
+      "source": "Financial Times"
     },
     {
       "tag": "产品应用",
-      "title": "OpenRouter周榜",
-      "body": "OpenRouter周榜：DeepSeek继续领跑腾讯混元新模型空降第三- AI 人工智能。",
-      "source": "cnBeta.COM"
+      "title": "2026 年 5 大人工智能故事",
+      "body": "以及我们应该对人工智能有多么恐惧。",
+      "source": "IEEE Spectrum"
     },
     {
       "tag": "前沿科技",
-      "title": "DeepSeek研究员",
-      "body": "DeepSeek研究员：别“大睡”了，明年AI强到难以想象。",
-      "source": "智东西"
+      "title": "在间谍软件指控后",
+      "body": "在间谍软件指控后，Anthropic 禁用隐藏的克劳德欺诈测试。",
+      "source": "Financial Times"
     }
   ],
   "leaders": [
     {
-      "name": "王兴兴｜宇树科技创始人",
-      "title": "宇树科技王兴兴称机器人量产速度非常快",
-      "body": "宇树科技王兴兴称机器人量产速度非常快。",
-      "source": "21财经",
-      "published_at": "2026-12-28T19:00:00+08:00"
+      "name": "周鸿祎｜360创始人",
+      "title": "360推出AI全自动防御体系",
+      "body": "周鸿祎：智能体将成未来网络攻防主体，360推出AI全自动防御体系。",
+      "source": "量子位",
+      "published_at": "2026-12-29T17:43:52+08:00"
+    },
+    {
+      "name": "马斯克｜xAI创始人",
+      "title": "马斯克否认享受英伟达芯片折扣",
+      "body": "马斯克否认享受英伟达芯片折扣：我们和其他客户付的钱一样-市场参考。",
+      "source": "金十数据",
+      "published_at": "2026-12-30T00:06:18+08:00"
     },
     {
       "name": "纳德拉｜微软CEO",
-      "title": "微软 CEO 反思 AI",
-      "body": "微软 CEO 反思 AI：别只盯着算力，它真能让普通人生活更好吗|纳德拉|微软|AI|普通人_新浪新闻。",
-      "source": "新浪网",
-      "published_at": "2026-12-28T15:25:00+08:00"
-    },
-    {
-      "name": "扎克伯格｜Meta CEO",
-      "title": "扎克伯格叫停Meta AI换血计划",
-      "body": "扎克伯格叫停Meta AI换血计划：曾拟削减60%团队，取消11月第二轮裁员。",
-      "source": "凤凰网",
-      "published_at": "2026-12-27T08:19:44+08:00"
+      "title": "微软 CEO 纳德拉",
+      "body": "微软 CEO 纳德拉：AI 进步应以现实成果衡量，而非模型基准。",
+      "source": "TradingView",
+      "published_at": "2026-12-28T09:43:51+08:00"
     }
   ]
 }

@@ -1,31 +1,6 @@
 {
-  "last_issue": 46,
+  "last_issue": 47,
   "items": [
-    {
-      "key": "2d093e89461704ab14bd",
-      "title": "千问AI硬件苏州双店开业 前沿AI技术走入寻常百姓家",
-      "date": "2026-11-20"
-    },
-    {
-      "key": "b12a799ad62264785503",
-      "title": "2026年度“十大”科普热词发布，你熟悉几个？",
-      "date": "2026-11-20"
-    },
-    {
-      "key": "0db0d6f2839080d501fe",
-      "title": "聚力新智能 链接芯未来｜国器传感亮相第三届新能源创新发展高峰论坛",
-      "date": "2026-11-20"
-    },
-    {
-      "key": "d0ed014bc99c6e13c579",
-      "title": "就在下周！2026香港AI科普周暨AI未来生活节，重磅来袭！快来红磡新海滨，和机器人一起过周末中国基金报",
-      "date": "2026-11-20"
-    },
-    {
-      "key": "d98b2b7c366ea0ff954d",
-      "title": "黄仁勋据称将创办新的半导体公司 或将筹资500亿用于创业",
-      "date": "2026-11-20"
-    },
     {
       "key": "4663fe5ca1e200d7fbbe",
       "title": "马斯克呛声奥尔特曼：预计SpaceX不会向OpenAI出售任何算力",
@@ -2490,6 +2465,41 @@
       "key": "4a9974d05ead9f952b6e",
       "title": "扎克伯格叫停Meta AI换血计划：曾拟削减60%团队，取消11月第二轮裁员",
       "date": "2026-12-29"
+    },
+    {
+      "key": "1c4ad9cce302143993ce",
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "date": "2026-12-30"
+    },
+    {
+      "key": "c00647b80170a63f18c2",
+      "title": "FBI investigates theft of Google’s state of the art AI model",
+      "date": "2026-12-30"
+    },
+    {
+      "key": "6ea12b3a6190bcfae4fd",
+      "title": "The Top 5 AI Stories of 2026",
+      "date": "2026-12-30"
+    },
+    {
+      "key": "a64878e6598b55719783",
+      "title": "Anthropic disables hidden Claude fraud test after spyware accusations",
+      "date": "2026-12-30"
+    },
+    {
+      "key": "6430912f2697de465cb5",
+      "title": "周鸿祎：智能体将成未来网络攻防主体，360推出AI全自动防御体系",
+      "date": "2026-12-30"
+    },
+    {
+      "key": "24270044244beb8c9f3e",
+      "title": "马斯克否认享受英伟达芯片折扣：我们和其他客户付的钱一样-市场参考",
+      "date": "2026-12-30"
+    },
+    {
+      "key": "a9bbc2fb08d4e8fe933f",
+      "title": "微软 CEO 纳德拉：AI 进步应以现实成果衡量，而非模型基准",
+      "date": "2026-12-30"
     }
   ]
 }
