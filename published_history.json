@@ -1,41 +1,6 @@
 {
-  "last_issue": 47,
+  "last_issue": 48,
   "items": [
-    {
-      "key": "4663fe5ca1e200d7fbbe",
-      "title": "马斯克呛声奥尔特曼：预计SpaceX不会向OpenAI出售任何算力",
-      "date": "2026-11-20"
-    },
-    {
-      "key": "efbc2d5089bde68a5afa",
-      "title": "“这是AMD的巨大机遇”：苏姿丰谈黄仁勋离任英伟达CEO，他是杰出领袖",
-      "date": "2026-11-20"
-    },
-    {
-      "key": "13cb417b7b66b36f5b06",
-      "title": "烟台—北欧“人工智能+”企业洽谈会成功举办",
-      "date": "2026-11-21"
-    },
-    {
-      "key": "4a5169ee1c77731447b1",
-      "title": "东风智能化成果亮相中国5G+工业互联网大会",
-      "date": "2026-11-21"
-    },
-    {
-      "key": "9a4535433e13c0c5ed81",
-      "title": "2026探索大会在京举行 虚实交融共探智能时代共生新图景",
-      "date": "2026-11-21"
-    },
-    {
-      "key": "33f084e4b866646b7689",
-      "title": "北京市科学技术奖励大会召开，尹力为获奖科学家代表颁奖，要求推动北京（京津冀）国际科技创新中心跃升发展",
-      "date": "2026-11-21"
-    },
-    {
-      "key": "c430e0935f1d9aa53d8e",
-      "title": "VOA今日焦点 (2026年11月20日) “特习会”谈及黄仁勋事件 同意为超级智能加装“护栏” | 美芯片制造领先中国十年？AI专家评估美中差距",
-      "date": "2026-11-21"
-    },
     {
       "key": "e873d5174533e34b0b3e",
       "title": "书讯｜从黄仁勋到奥尔特曼：AI巨头如何影响美国政治？",
@@ -2500,6 +2465,41 @@
       "key": "a9bbc2fb08d4e8fe933f",
       "title": "微软 CEO 纳德拉：AI 进步应以现实成果衡量，而非模型基准",
       "date": "2026-12-30"
+    },
+    {
+      "key": "e900f10d1a83a7e995ea",
+      "title": "Anthropic Pulls Hidden Tracking Code After User Backlash",
+      "date": "2026-12-31"
+    },
+    {
+      "key": "6000f2383513f0982c0c",
+      "title": "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports",
+      "date": "2026-12-31"
+    },
+    {
+      "key": "a684d3ac1fbb28f5ed14",
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "date": "2026-12-31"
+    },
+    {
+      "key": "f78e9382ebf809bac8c8",
+      "title": "新一代高效能AI模型：DeepSeek-V4技术解析与应用实践",
+      "date": "2026-12-31"
+    },
+    {
+      "key": "2fa2523191429093ea9c",
+      "title": "周鸿祎发布2027年十大AI预测，文章复盘其与傅盛三年AI预测分歧",
+      "date": "2026-12-31"
+    },
+    {
+      "key": "0c93ce6c18b3da891a0c",
+      "title": "马斯克、奥尔特曼、扎克伯格等五大AI巨头掌门人将首次共同出席美国国会听证会接受质询，事关人工智能安全问题",
+      "date": "2026-12-31"
+    },
+    {
+      "key": "abe96723f2797510d4ff",
+      "title": "英伟达在人工智能芯片市场的主导地位松动 ，黄仁勋面临竞争与政治压力",
+      "date": "2026-12-31"
     }
   ]
 }

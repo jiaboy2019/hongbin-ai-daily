@@ -1,52 +1,52 @@
 {
-  "issue": "047",
-  "date": "2026-12-30",
+  "issue": "048",
+  "date": "2026-12-31",
   "headline": {
-    "title": "Nvidia 自 2023 年以来最大的初创企业押注",
-    "body": "Nvidia 自 2023 年以来最大的初创企业押注，从人工智能实验室到机器人。",
-    "source": "TechCrunch"
+    "title": "在用户强烈反对后，Anthropic 撤回了隐藏的跟踪代码",
+    "body": "在用户强烈反对后，Anthropic 撤回了隐藏的跟踪代码。",
+    "source": "Bloomberg"
   },
   "updates": [
     {
       "tag": "AI动态",
-      "title": "FBI 调查谷歌最先进的人工智能模型被盗事件",
-      "body": "FBI 调查谷歌最先进的人工智能模型被盗事件。",
-      "source": "Financial Times"
+      "title": "据《Information》报道",
+      "body": "据《Information》报道。",
+      "source": "Reuters"
     },
     {
       "tag": "产品应用",
-      "title": "2026 年 5 大人工智能故事",
-      "body": "以及我们应该对人工智能有多么恐惧。",
-      "source": "IEEE Spectrum"
+      "title": "谷歌称尖端人工智能代码在圣诞节黑客攻击中被盗",
+      "body": "此次泄露加剧了与先进的新人工智能系统的兴起有关的网络攻击浪潮。",
+      "source": "BBC News"
     },
     {
       "tag": "前沿科技",
-      "title": "在间谍软件指控后",
-      "body": "在间谍软件指控后，Anthropic 禁用隐藏的克劳德欺诈测试。",
-      "source": "Financial Times"
+      "title": "新一代高效能AI模型",
+      "body": "新一代高效能AI模型：DeepSeek-V4技术解析与应用实践。",
+      "source": "Baidu AI Cloud"
     }
   ],
   "leaders": [
     {
       "name": "周鸿祎｜360创始人",
-      "title": "360推出AI全自动防御体系",
-      "body": "周鸿祎：智能体将成未来网络攻防主体，360推出AI全自动防御体系。",
-      "source": "量子位",
-      "published_at": "2026-12-29T17:43:52+08:00"
+      "title": "周鸿祎发布2027年十大AI预测",
+      "body": "周鸿祎发布2027年十大AI预测，文章复盘其与傅盛三年AI预测分歧。",
+      "source": "虎嗅网",
+      "published_at": "2026-12-29T07:55:36+08:00"
     },
     {
-      "name": "马斯克｜xAI创始人",
-      "title": "马斯克否认享受英伟达芯片折扣",
-      "body": "马斯克否认享受英伟达芯片折扣：我们和其他客户付的钱一样-市场参考。",
-      "source": "金十数据",
-      "published_at": "2026-12-30T00:06:18+08:00"
+      "name": "奥尔特曼｜OpenAI CEO",
+      "title": "事关人工智能安全问题",
+      "body": "马斯克、奥尔特曼、扎克伯格等五大AI巨头掌门人将首次共同出席美国国会听证会接受质询，事关人工智能安全问题。",
+      "source": "中新经纬",
+      "published_at": "2026-12-30T10:01:50+08:00"
     },
     {
-      "name": "纳德拉｜微软CEO",
-      "title": "微软 CEO 纳德拉",
-      "body": "微软 CEO 纳德拉：AI 进步应以现实成果衡量，而非模型基准。",
-      "source": "TradingView",
-      "published_at": "2026-12-28T09:43:51+08:00"
+      "name": "黄仁勋｜英伟达CEO",
+      "title": "英伟达在人工智能芯片市场的主导地位松动",
+      "body": "英伟达在人工智能芯片市场的主导地位松动 ，黄仁勋面临竞争与政治压力。",
+      "source": "News.QQ.com",
+      "published_at": "2026-12-30T12:15:14+08:00"
     }
   ]
 }
