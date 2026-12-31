@@ -1,52 +1,52 @@
 {
-  "issue": "048",
-  "date": "2026-12-31",
+  "issue": "049",
+  "date": "2027-01-01",
   "headline": {
-    "title": "在用户强烈反对后，Anthropic 撤回了隐藏的跟踪代码",
-    "body": "在用户强烈反对后，Anthropic 撤回了隐藏的跟踪代码。",
-    "source": "Bloomberg"
+    "title": "AI智能体引爆CPU需求",
+    "body": "AI智能体引爆CPU需求！SemiAnalysis分析师预言AMD(AMD.US)新一代EPYC明年将力压英伟达、英特尔。",
+    "source": "证券之星"
   },
   "updates": [
     {
       "tag": "AI动态",
-      "title": "据《Information》报道",
-      "body": "据《Information》报道。",
-      "source": "Reuters"
+      "title": "AIR 7日谈｜PI 发布新一代 π1 模型",
+      "body": "AIR 7日谈｜PI 发布新一代 π1 模型。",
+      "source": "新浪网"
     },
     {
       "tag": "产品应用",
-      "title": "谷歌称尖端人工智能代码在圣诞节黑客攻击中被盗",
-      "body": "此次泄露加剧了与先进的新人工智能系统的兴起有关的网络攻击浪潮。",
-      "source": "BBC News"
+      "title": "微软AI主管发布15大预测",
+      "body": "比人类更厉害的“外星智能”明年来袭？微软AI主管发布15大预测。",
+      "source": "东方财富"
     },
     {
       "tag": "前沿科技",
-      "title": "新一代高效能AI模型",
-      "body": "新一代高效能AI模型：DeepSeek-V4技术解析与应用实践。",
-      "source": "Baidu AI Cloud"
+      "title": "清华与百度联合发布《AI新职业路线图",
+      "body": "清华与百度联合发布《AI新职业路线图。",
+      "source": "智源社区"
     }
   ],
   "leaders": [
     {
-      "name": "周鸿祎｜360创始人",
-      "title": "周鸿祎发布2027年十大AI预测",
-      "body": "周鸿祎发布2027年十大AI预测，文章复盘其与傅盛三年AI预测分歧。",
-      "source": "虎嗅网",
-      "published_at": "2026-12-29T07:55:36+08:00"
+      "name": "AI｜AI相关从业者",
+      "title": "微软(MSFT.US)AI负责人",
+      "body": "微软(MSFT.US)AI负责人：2027年或现严重AI失控事件但医疗领域也将迎来突破_全球市场_财经。",
+      "source": "证券之星",
+      "published_at": "2026-12-31T08:02:27+08:00"
     },
     {
-      "name": "奥尔特曼｜OpenAI CEO",
-      "title": "事关人工智能安全问题",
-      "body": "马斯克、奥尔特曼、扎克伯格等五大AI巨头掌门人将首次共同出席美国国会听证会接受质询，事关人工智能安全问题。",
-      "source": "中新经纬",
-      "published_at": "2026-12-30T10:01:50+08:00"
+      "name": "雷军｜小米创始人",
+      "title": "推动机器人从演示走向干活",
+      "body": "雷军宣布小米近期开源Xiaomi-Robotics-2模型：推动机器人从演示走向干活。",
+      "source": "驱动之家",
+      "published_at": "2026-12-30T22:47:00+08:00"
     },
     {
       "name": "黄仁勋｜英伟达CEO",
-      "title": "英伟达在人工智能芯片市场的主导地位松动",
-      "body": "英伟达在人工智能芯片市场的主导地位松动 ，黄仁勋面临竞争与政治压力。",
-      "source": "News.QQ.com",
-      "published_at": "2026-12-30T12:15:14+08:00"
+      "title": "进军顶尖AI大模型研发",
+      "body": "黄仁勋宣布NVIDIA新战略！进军顶尖AI大模型研发：全程未提RTX 60显卡。",
+      "source": "驱动之家",
+      "published_at": "2026-12-31T15:48:00+08:00"
     }
   ]
 }
