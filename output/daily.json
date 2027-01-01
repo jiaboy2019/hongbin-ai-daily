@@ -1,52 +1,52 @@
 {
-  "issue": "049",
-  "date": "2027-01-01",
+  "issue": "050",
+  "date": "2027-01-02",
   "headline": {
-    "title": "AI智能体引爆CPU需求",
-    "body": "AI智能体引爆CPU需求！SemiAnalysis分析师预言AMD(AMD.US)新一代EPYC明年将力压英伟达、英特尔。",
-    "source": "证券之星"
+    "title": "AI新模型技术解析",
+    "body": "AI新模型技术解析：GPT 5.5与DeepSeek V4的效能革命。",
+    "source": "Baidu AI Cloud"
   },
   "updates": [
     {
       "tag": "AI动态",
-      "title": "AIR 7日谈｜PI 发布新一代 π1 模型",
-      "body": "AIR 7日谈｜PI 发布新一代 π1 模型。",
-      "source": "新浪网"
+      "title": "中国呼吁人工智能开发商“控制极端风险”",
+      "body": "中国呼吁人工智能开发商“控制极端风险”。",
+      "source": "Financial Times"
     },
     {
       "tag": "产品应用",
-      "title": "微软AI主管发布15大预测",
-      "body": "比人类更厉害的“外星智能”明年来袭？微软AI主管发布15大预测。",
-      "source": "东方财富"
+      "title": "SPAC 回来了",
+      "body": "SPAC 回来了，机器人制造商正在排队使用它们。",
+      "source": "TechCrunch"
     },
     {
       "tag": "前沿科技",
-      "title": "清华与百度联合发布《AI新职业路线图",
-      "body": "清华与百度联合发布《AI新职业路线图。",
-      "source": "智源社区"
+      "title": "Claude自动模式将全球上线",
+      "body": "刚刚，Claude自动模式将全球上线，OpenAI曝出最恐怖一幕。",
+      "source": "36Kr"
     }
   ],
   "leaders": [
     {
-      "name": "AI｜AI相关从业者",
-      "title": "微软(MSFT.US)AI负责人",
-      "body": "微软(MSFT.US)AI负责人：2027年或现严重AI失控事件但医疗领域也将迎来突破_全球市场_财经。",
-      "source": "证券之星",
-      "published_at": "2026-12-31T08:02:27+08:00"
-    },
-    {
-      "name": "雷军｜小米创始人",
-      "title": "推动机器人从演示走向干活",
-      "body": "雷军宣布小米近期开源Xiaomi-Robotics-2模型：推动机器人从演示走向干活。",
-      "source": "驱动之家",
-      "published_at": "2026-12-30T22:47:00+08:00"
+      "name": "马斯克｜xAI创始人",
+      "title": "传用对手AI训练Grok 马斯克震怒",
+      "body": "传用对手AI训练Grok 马斯克震怒。",
+      "source": "马来西亚东方日报",
+      "published_at": "2026-12-31T11:27:00+08:00"
     },
     {
       "name": "黄仁勋｜英伟达CEO",
-      "title": "进军顶尖AI大模型研发",
-      "body": "黄仁勋宣布NVIDIA新战略！进军顶尖AI大模型研发：全程未提RTX 60显卡。",
-      "source": "驱动之家",
-      "published_at": "2026-12-31T15:48:00+08:00"
+      "title": "黄仁勋婚外情对象被指涉谍",
+      "body": "黄仁勋婚外情对象被指涉谍！纽时揭英伟达芯片风波内幕。",
+      "source": "https://haiwaiwai.com/",
+      "published_at": "2027-01-01T07:35:18+08:00"
+    },
+    {
+      "name": "纳德拉｜微软CEO",
+      "title": "微软 CEO 纳德拉最新长文",
+      "body": "微软 CEO 纳德拉最新长文：AI 的黄金时代，要属于活着的人。",
+      "source": "新浪财经",
+      "published_at": "2026-12-31T06:30:00+08:00"
     }
   ]
 }
